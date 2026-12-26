@@ -1,7 +1,7 @@
 name: taallam_lugha
 description: "تعلم لغة - تعلم الإنجليزية بالصور والنطق"
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.0+1
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
@@ -15,6 +15,7 @@ dependencies:
   flutter_tts: ^4.2.0
   shared_preferences: ^2.3.2
   url_launcher: ^6.3.0
+  video_player: ^2.9.2
 
 dev_dependencies:
   flutter_test:
@@ -24,10 +25,8 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/content/
-    - assets/cards/u01_food/
-    - assets/cards/u02_animals/
-    - assets/cards/u03_family/
-    - assets/cards/u04_home/
-    - assets/cards/u05_colors/
-    - assets/cards/u06_numbers/
+    - assets/content/a1_words.json
+    - assets/content/grammar_a1.json
+    - assets/content/placement.json
+    - assets/cards/a1/
+    - assets/videos/a1/

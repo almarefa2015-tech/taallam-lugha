@@ -1,0 +1,997 @@
+{
+ "level": 1,
+ "title": "الجرامر – المستوى الأول",
+ "lessons": [
+  {
+   "id": "g1_sentence",
+   "title": "تكوين الجملة الإنجليزية",
+   "intro": "الجملة الإنجليزية البسيطة ليها ترتيب ثابت: الفاعل الأول، بعده الفعل، وبعده باقي الكلام.",
+   "points": [
+    "الفاعل (Subject): الشخص أو الشيء اللي بيعمل الفعل، زي I أو Ali أو The cat.",
+    "الفعل (Verb): الحدث نفسه، زي eat أو play أو read.",
+    "المفعول أو التكملة (Object): الحاجة اللي وقع عليها الفعل، زي an apple.",
+    "في العربي ممكن نبدأ بالفعل (يأكل علي تفاحة)، لكن في الإنجليزي لازم الفاعل الأول: Ali eats an apple."
+   ],
+   "examples": [
+    [
+     "I eat bread.",
+     "أنا آكل خبزًا."
+    ],
+    [
+     "Sara reads a book.",
+     "سارة تقرأ كتابًا."
+    ],
+    [
+     "We play football.",
+     "نحن نلعب كرة القدم."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "أنهي جملة ترتيبها صح؟",
+     "options": [
+      "Eat I bread.",
+      "I eat bread.",
+      "Bread I eat."
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "في جملة: Omar drinks milk — مين الفاعل؟",
+     "options": [
+      "Omar",
+      "drinks",
+      "milk"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "في جملة: The boy kicks the ball — إيه الفعل؟",
+     "options": [
+      "boy",
+      "kicks",
+      "ball"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "أنا أحب الشاي.",
+     "answer": "I like tea"
+    },
+    {
+     "kind": "order",
+     "ar": "هي تكتب رسالة.",
+     "answer": "She writes a letter"
+    }
+   ]
+  },
+  {
+   "id": "g1_noun",
+   "title": "الاسم والمفرد والجمع",
+   "intro": "الاسم (Noun) هو اسم شخص أو مكان أو حاجة: teacher, school, apple.",
+   "points": [
+    "الجمع في الغالب بنزوّد s في الآخر: book ← books.",
+    "لو الكلمة بتخلص بـ s أو sh أو ch أو x بنزوّد es: bus ← buses، box ← boxes.",
+    "لو بتخلص بحرف ساكن + y بنشيل y ونحط ies: baby ← babies.",
+    "فيه كلمات جمعها مختلف خالص وبتتحفظ: man ← men، woman ← women، child ← children، foot ← feet."
+   ],
+   "examples": [
+    [
+     "one cat → two cats",
+     "قطة واحدة ← قطتان"
+    ],
+    [
+     "one bus → three buses",
+     "أتوبيس ← ثلاث أتوبيسات"
+    ],
+    [
+     "one child → many children",
+     "طفل ← أطفال كثيرون"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "جمع كلمة book هو:",
+     "options": [
+      "bookes",
+      "books",
+      "bookies"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "جمع كلمة box هو:",
+     "options": [
+      "boxs",
+      "boxes",
+      "boxies"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "جمع كلمة baby هو:",
+     "options": [
+      "babys",
+      "babies",
+      "babyes"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "جمع كلمة man هو:",
+     "options": [
+      "mans",
+      "men",
+      "mens"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "جمع كلمة foot هو:",
+     "options": [
+      "foots",
+      "feet",
+      "feets"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "g1_article_a",
+   "title": "أداة النكرة a و an",
+   "intro": "بنستخدم a أو an قبل الاسم المفرد لما نقصد أي واحد منه (زي التنوين في العربي: كتابٌ).",
+   "points": [
+    "a قبل الكلمة اللي بتبدأ بصوت ساكن: a cat، a book، a house.",
+    "an قبل الكلمة اللي بتبدأ بصوت متحرك (a, e, i, o, u): an apple، an egg، an orange.",
+    "المهم الصوت مش الحرف: an hour (لأن h مش بتتنطق)، a university (لأنها بتتنطق يو).",
+    "مش بنستخدم a أو an مع الجمع: books مش a books."
+   ],
+   "examples": [
+    [
+     "I have a pen.",
+     "معي قلم."
+    ],
+    [
+     "She eats an apple.",
+     "هي تأكل تفاحة."
+    ],
+    [
+     "Wait an hour.",
+     "انتظر ساعة."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "___ egg",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ dog",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "___ orange",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ hour",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "I have ___ car.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "g1_article_the",
+   "title": "أداة المعرفة the",
+   "intro": "the زي «ال» في العربي: بنستخدمها لما نتكلم عن حاجة معروفة أو اتذكرت قبل كده.",
+   "points": [
+    "I see a cat. The cat is black. (أول مرة a، وبعدها the لأنها بقت معروفة)",
+    "مع الحاجات اللي مفيش منها غير واحد: the sun، the sky، the moon.",
+    "the بتنفع مع المفرد والجمع: the book، the books.",
+    "مش بنستخدمها مع أسماء الأشخاص وأغلب أسماء البلاد: Ali، Egypt (مش the Ali)."
+   ],
+   "examples": [
+    [
+     "Open the door, please.",
+     "افتح الباب من فضلك."
+    ],
+    [
+     "The sun is hot.",
+     "الشمس حارة."
+    ],
+    [
+     "I have a dog. The dog is small.",
+     "عندي كلب. الكلب صغير."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "___ sun is very hot.",
+     "options": [
+      "A",
+      "The",
+      "An"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "I bought a pen. ___ pen is blue.",
+     "options": [
+      "A",
+      "The",
+      "An"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "Look at ___ sky!",
+     "options": [
+      "a",
+      "the",
+      "an"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ Ali is my friend.",
+     "options": [
+      "The",
+      "(لا شيء)",
+      "A"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "g1_pronouns",
+   "title": "الضمائر: I, you, he, she, it, we, they",
+   "intro": "الضمائر بنستخدمها مكان الاسم علشان منكررهوش.",
+   "points": [
+    "I = أنا ، you = أنت / أنتِ / أنتم ، he = هو (للمذكر) ، she = هي (للمؤنث).",
+    "it = للحاجات والحيوانات (هو / هي لغير العاقل): The cat → it.",
+    "we = نحن ، they = هم / هن (للجمع، ناس أو حاجات).",
+    "I دايمًا بتتكتب بحرف كبير في أي مكان في الجملة."
+   ],
+   "examples": [
+    [
+     "Ali is my brother. He is ten.",
+     "علي أخي. هو عمره عشر سنين."
+    ],
+    [
+     "Mona is a doctor. She is kind.",
+     "منى طبيبة. هي لطيفة."
+    ],
+    [
+     "The books are new. They are on the table.",
+     "الكتب جديدة. هي على الطاولة."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "My mother is a teacher. ___ is nice.",
+     "options": [
+      "He",
+      "She",
+      "It"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "The car is red. ___ is fast.",
+     "options": [
+      "He",
+      "She",
+      "It"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "Ahmed and I are friends. ___ play together.",
+     "options": [
+      "They",
+      "We",
+      "You"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "The boys are at school. ___ are students.",
+     "options": [
+      "We",
+      "They",
+      "He"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "Omar is my father. ___ is a driver.",
+     "options": [
+      "He",
+      "She",
+      "It"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "g1_be",
+   "title": "فعل الكينونة: am / is / are",
+   "intro": "في العربي بنقول «أنا طالب» من غير فعل. في الإنجليزي لازم فعل be في النص: I am a student.",
+   "points": [
+    "I ← am : I am happy.",
+    "he / she / it أو اسم مفرد ← is : She is a nurse. The cat is small.",
+    "you / we / they أو اسم جمع ← are : We are friends. The apples are red.",
+    "في الكلام بنختصر: I'm ، he's ، she's ، it's ، we're ، they're ، you're."
+   ],
+   "examples": [
+    [
+     "I am tired.",
+     "أنا تعبان."
+    ],
+    [
+     "The weather is cold.",
+     "الجو بارد."
+    ],
+    [
+     "They are at home.",
+     "هم في البيت."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I ___ a student.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "My sister ___ a doctor.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "We ___ happy.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "The dogs ___ big.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "It ___ hot today.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "g1_be_neg_q",
+   "title": "النفي والسؤال مع am / is / are",
+   "intro": "النفي: بنحط not بعد am / is / are. السؤال: بنقدّم am / is / are على الفاعل.",
+   "points": [
+    "النفي: I am not sad. She is not (isn't) here. They are not (aren't) at school.",
+    "السؤال: Are you a teacher? Is he your brother? Is it cold?",
+    "الإجابة المختصرة: Yes, I am. / No, I'm not. — Yes, he is. / No, he isn't."
+   ],
+   "examples": [
+    [
+     "He isn't at home.",
+     "هو مش في البيت."
+    ],
+    [
+     "Are you hungry?",
+     "أنت جعان؟"
+    ],
+    [
+     "Is the shop open? Yes, it is.",
+     "المحل مفتوح؟ أيوه."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "She ___ a teacher. (نفي)",
+     "options": [
+      "is not",
+      "not is",
+      "are not"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "___ you ready?",
+     "options": [
+      "Is",
+      "Are",
+      "Am"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ he your friend?",
+     "options": [
+      "Is",
+      "Are",
+      "Am"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "Is it cold? — Yes, ___",
+     "options": [
+      "it is",
+      "it are",
+      "is it"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "order",
+     "ar": "هل هم طلاب؟",
+     "answer": "Are they students"
+    }
+   ]
+  },
+  {
+   "id": "g1_present",
+   "title": "المضارع البسيط (الحاجات المتكررة والعادات)",
+   "intro": "بنستخدمه للعادات والحقائق: I drink tea every morning.",
+   "points": [
+    "مع I / you / we / they الفعل زي ما هو: I play ، they read.",
+    "مع he / she / it بنزوّد s للفعل: he plays ، she reads ، it rains.",
+    "بنزوّد es لو الفعل بيخلص بـ o أو sh أو ch أو s أو x: go ← goes، watch ← watches، wash ← washes.",
+    "have مع he / she / it تبقى has: She has a cat."
+   ],
+   "examples": [
+    [
+     "I walk to school.",
+     "أنا أمشي للمدرسة."
+    ],
+    [
+     "He drinks coffee every day.",
+     "هو يشرب قهوة كل يوم."
+    ],
+    [
+     "She goes to work by bus.",
+     "هي تذهب للشغل بالأتوبيس."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "She ___ English every day.",
+     "options": [
+      "speak",
+      "speaks",
+      "speakes"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "They ___ football.",
+     "options": [
+      "play",
+      "plays",
+      "playes"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "He ___ to school at seven.",
+     "options": [
+      "go",
+      "gos",
+      "goes"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "My father ___ the car.",
+     "options": [
+      "wash",
+      "washs",
+      "washes"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "Mona ___ two brothers.",
+     "options": [
+      "have",
+      "has",
+      "haves"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "g1_present_neg",
+   "title": "النفي والسؤال في المضارع البسيط: do / does",
+   "intro": "علشان ننفي أو نسأل في المضارع البسيط بنستخدم do أو does.",
+   "points": [
+    "النفي: I / you / we / they ← don't + الفعل: I don't like milk.",
+    "he / she / it ← doesn't + الفعل من غير s: He doesn't like milk (مش likes).",
+    "السؤال: Do you speak English? Does she work here?",
+    "الإجابة: Yes, I do. / No, I don't. — Yes, she does. / No, she doesn't."
+   ],
+   "examples": [
+    [
+     "I don't eat meat.",
+     "أنا مش باكل لحمة."
+    ],
+    [
+     "Does he play football?",
+     "هو بيلعب كورة؟"
+    ],
+    [
+     "She doesn't drink coffee.",
+     "هي مش بتشرب قهوة."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I ___ like fish.",
+     "options": [
+      "don't",
+      "doesn't",
+      "not"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "He ___ play tennis.",
+     "options": [
+      "don't",
+      "doesn't",
+      "isn't"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ you live in Cairo?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "Does she ___ here?",
+     "options": [
+      "works",
+      "work",
+      "working"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "هل تحب القهوة؟",
+     "answer": "Do you like coffee"
+    }
+   ]
+  },
+  {
+   "id": "g1_adjectives",
+   "title": "الصفة (Adjective)",
+   "intro": "الصفة بتوصف الاسم: big, small, happy, red.",
+   "points": [
+    "في الإنجليزي الصفة قبل الاسم (عكس العربي): a big house = بيت كبير.",
+    "الصفة مش بتتغير مع الجمع: a red car ← two red cars (مش reds).",
+    "ممكن تيجي الصفة بعد am / is / are: The house is big."
+   ],
+   "examples": [
+    [
+     "a beautiful garden",
+     "حديقة جميلة"
+    ],
+    [
+     "The tea is hot.",
+     "الشاي سخن."
+    ],
+    [
+     "I have a new phone.",
+     "معي تليفون جديد."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "بيت صغير =",
+     "options": [
+      "a house small",
+      "a small house",
+      "a smalls house"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "They are ___ cars.",
+     "options": [
+      "fasts",
+      "fast",
+      "a fast"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "The weather is ___.",
+     "options": [
+      "cold",
+      "colds",
+      "a cold"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "order",
+     "ar": "هي بنت سعيدة.",
+     "answer": "She is a happy girl"
+    }
+   ]
+  },
+  {
+   "id": "g1_this_that",
+   "title": "this / that / these / those",
+   "intro": "كلمات الإشارة بتفرق بين القريب والبعيد، والمفرد والجمع.",
+   "points": [
+    "this = هذا / هذه (قريب، مفرد): This is my bag.",
+    "that = ذلك / تلك (بعيد، مفرد): That is a mosque.",
+    "these = هؤلاء / هذه (قريب، جمع): These are my shoes.",
+    "those = أولئك / تلك (بعيد، جمع): Those are birds."
+   ],
+   "examples": [
+    [
+     "This book is easy.",
+     "الكتاب ده سهل."
+    ],
+    [
+     "That car is fast.",
+     "العربية دي (اللي بعيد) سريعة."
+    ],
+    [
+     "These apples are red.",
+     "التفاح ده أحمر."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "___ is my pen. (قريب، مفرد)",
+     "options": [
+      "This",
+      "These",
+      "Those"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "___ are my friends. (قريب، جمع)",
+     "options": [
+      "This",
+      "That",
+      "These"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "Look at ___ birds in the sky! (بعيد، جمع)",
+     "options": [
+      "this",
+      "those",
+      "that"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ house over there is big. (بعيد، مفرد)",
+     "options": [
+      "That",
+      "These",
+      "This"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "g1_have",
+   "title": "have / has (الملكية)",
+   "intro": "بنستخدم have و has علشان نقول «عندي / معي».",
+   "points": [
+    "I / you / we / they ← have: I have a brother.",
+    "he / she / it ← has: She has a cat. The house has two doors.",
+    "النفي: I don't have a car. He doesn't have a phone. (بعد doesn't نرجع have)"
+   ],
+   "examples": [
+    [
+     "We have a big family.",
+     "عندنا عيلة كبيرة."
+    ],
+    [
+     "He has black hair.",
+     "شعره أسود."
+    ],
+    [
+     "I don't have money.",
+     "معيش فلوس."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I ___ two sisters.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "My father ___ a new car.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "The cat ___ green eyes.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "She doesn't ___ a computer.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "g1_prepositions",
+   "title": "حروف المكان: in / on / under / next to",
+   "intro": "بنستخدمها علشان نقول الحاجة فين.",
+   "points": [
+    "in = في (جوّه): The milk is in the kitchen.",
+    "on = على (فوق وملامس): The book is on the table.",
+    "under = تحت: The cat is under the bed.",
+    "next to = جنب: The bank is next to the hospital."
+   ],
+   "examples": [
+    [
+     "The key is in my bag.",
+     "المفتاح في شنطتي."
+    ],
+    [
+     "The cup is on the table.",
+     "الكوباية على الطرابيزة."
+    ],
+    [
+     "The shoes are under the chair.",
+     "الجزمة تحت الكرسي."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "The phone is ___ the table. (فوقها)",
+     "options": [
+      "in",
+      "on",
+      "under"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "The dog is ___ the bed. (تحته)",
+     "options": [
+      "on",
+      "in",
+      "under"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "The money is ___ the bag. (جوّه)",
+     "options": [
+      "in",
+      "on",
+      "next to"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "The park is ___ the school. (جنبها)",
+     "options": [
+      "under",
+      "next to",
+      "in"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "g1_questions",
+   "title": "كلمات السؤال: what, where, when, who, why, how",
+   "intro": "كلمة السؤال بتيجي في أول الجملة، وبعدها is / are أو do / does.",
+   "points": [
+    "What = إيه / ماذا: What is your name?",
+    "Where = فين / أين: Where is the bank?",
+    "When = إمتى / متى: When is the test?",
+    "Who = مين / من: Who is she?  —  Why = ليه / لماذا: Why are you sad?  —  How = إزاي / كيف: How are you?"
+   ],
+   "examples": [
+    [
+     "What is this?",
+     "إيه ده؟"
+    ],
+    [
+     "Where do you live?",
+     "ساكن فين؟"
+    ],
+    [
+     "How old are you?",
+     "عندك كام سنة؟"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "___ is your name? — My name is Ali.",
+     "options": [
+      "Where",
+      "What",
+      "Who"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ is the hospital? — It's next to the bank.",
+     "options": [
+      "Where",
+      "When",
+      "Why"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "___ is that man? — He is my uncle.",
+     "options": [
+      "What",
+      "Who",
+      "How"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ are you? — I'm fine, thank you.",
+     "options": [
+      "How",
+      "What",
+      "Where"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "___ is the party? — On Friday.",
+     "options": [
+      "Who",
+      "When",
+      "Why"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

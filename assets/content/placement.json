@@ -1,0 +1,206 @@
+{
+ "questions": [
+  {
+   "kind": "letters",
+   "level": "A1",
+   "word": "apple",
+   "shown": "ap_le",
+   "hint": "تفاحة"
+  },
+  {
+   "kind": "letters",
+   "level": "A1",
+   "word": "house",
+   "shown": "h_u_e",
+   "hint": "بيت"
+  },
+  {
+   "kind": "letters",
+   "level": "A1",
+   "word": "water",
+   "shown": "wa_er",
+   "hint": "ماء"
+  },
+  {
+   "kind": "gap",
+   "level": "A1",
+   "q": "I ___ a student.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "gap",
+   "level": "A1",
+   "q": "She ___ two brothers.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "A1",
+   "q": "The cat is ___ the table.",
+   "options": [
+    "on",
+    "at",
+    "of"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "letters",
+   "level": "A2",
+   "word": "kitchen",
+   "shown": "ki_c_en",
+   "hint": "مطبخ"
+  },
+  {
+   "kind": "letters",
+   "level": "A2",
+   "word": "tomorrow",
+   "shown": "tom_rr_w",
+   "hint": "غدًا"
+  },
+  {
+   "kind": "letters",
+   "level": "A2",
+   "word": "weather",
+   "shown": "we_th_r",
+   "hint": "الطقس"
+  },
+  {
+   "kind": "gap",
+   "level": "A2",
+   "q": "Yesterday I ___ to the market.",
+   "options": [
+    "go",
+    "went",
+    "gone"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "A2",
+   "q": "He is ___ than his brother.",
+   "options": [
+    "tall",
+    "taller",
+    "tallest"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "A2",
+   "q": "Look! The children ___ in the garden.",
+   "options": [
+    "play",
+    "are playing",
+    "plays"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "letters",
+   "level": "B1",
+   "word": "environment",
+   "shown": "envir_nm_nt",
+   "hint": "البيئة"
+  },
+  {
+   "kind": "letters",
+   "level": "B1",
+   "word": "comfortable",
+   "shown": "comf_rt_ble",
+   "hint": "مريح"
+  },
+  {
+   "kind": "gap",
+   "level": "B1",
+   "q": "I have lived here ___ 2015.",
+   "options": [
+    "for",
+    "since",
+    "from"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "B1",
+   "q": "If it rains, we ___ at home.",
+   "options": [
+    "stay",
+    "will stay",
+    "stayed"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "B1",
+   "q": "This book ___ by a famous writer.",
+   "options": [
+    "wrote",
+    "was written",
+    "is writing"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "letters",
+   "level": "B2",
+   "word": "nevertheless",
+   "shown": "nev_rth_less",
+   "hint": "ومع ذلك"
+  },
+  {
+   "kind": "letters",
+   "level": "B2",
+   "word": "acknowledge",
+   "shown": "ac_nowle_ge",
+   "hint": "يعترف بـ"
+  },
+  {
+   "kind": "gap",
+   "level": "B2",
+   "q": "If I ___ more time, I would travel the world.",
+   "options": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "B2",
+   "q": "She denied ___ the money.",
+   "options": [
+    "to take",
+    "taking",
+    "take"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "gap",
+   "level": "B2",
+   "q": "By next year, they ___ the new bridge.",
+   "options": [
+    "will finish",
+    "will have finished",
+    "finished"
+   ],
+   "answer": 1
+  }
+ ]
+}
