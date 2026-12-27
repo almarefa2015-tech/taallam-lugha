@@ -330,7 +330,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       color: const Color(0xFF061033),
                       child: _locked
                           ? Stack(fit: StackFit.expand, children: [
-                              Image.asset(w.thumb, fit: BoxFit.cover),
+                              Image.asset('assets/images/teacher_locked.webp', fit: BoxFit.cover),
                               const DecoratedBox(
                                 decoration: BoxDecoration(
                                   gradient: LinearGradient(
