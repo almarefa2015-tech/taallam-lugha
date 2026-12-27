@@ -6,6 +6,9 @@ on:
     workflows: ["Build APK"]
     types: [completed]
 
+permissions:
+  contents: write
+
 jobs:
   run:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
@@ -44,6 +47,15 @@ jobs:
             adb shell pidof com.khaled.taallam_lugha > pid.txt || echo "NOT RUNNING" > pid.txt
             adb logcat -d > logcat.txt
             grep -n -E "FATAL EXCEPTION|AndroidRuntime|flutter|Flutter|E/DartVM|Caused by|Exception" logcat.txt | head -200 > crash.txt || true
+
+      - name: Publish results to release "smoke"
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view smoke -R ${{ github.repository }} >/dev/null 2>&1 || gh release create smoke -R ${{ github.repository }} --prerelease --title "Smoke test" --notes "Emulator test results"
+          tail -c 3000000 logcat.txt > logcat-tail.txt || true
+          gh release upload smoke -R ${{ github.repository }} --clobber shot1.png shot2.png pid.txt crash.txt logcat-tail.txt || true
 
       - name: Upload results
         if: always()
