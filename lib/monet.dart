@@ -337,7 +337,7 @@ class _PremiumScreenState extends State<PremiumScreen> {
   @override
   Widget build(BuildContext context) {
     final price = Premium.product?.price ?? r'$2.99';
-    final yPrice = Premium.yearly?.price ?? r'$17.99';
+    final yPrice = Premium.yearly?.price ?? r'$24.99';
     return Scaffold(
       appBar: appBar('اشتراك النطق'),
       body: ValueListenableBuilder<bool>(
@@ -375,7 +375,7 @@ class _PremiumScreenState extends State<PremiumScreen> {
             const SizedBox(height: 10),
             _plan(
               selected: year,
-              title: 'سنوي – وفّر 50٪',
+              title: 'سنوي – وفّر 30٪',
               price: yPrice,
               note: 'في السنة – أرخص من الشهري',
               onTap: () => setState(() => year = true),
