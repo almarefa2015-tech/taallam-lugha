@@ -1,0 +1,16 @@
+name = "taallam-chat"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[ai]
+binding = "AI"
+
+# Per-device / per-IP burst limit (free on Workers).
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 12, period = 60 }
+
+[vars]
+MODEL = "@cf/meta/llama-3.1-8b-instruct-fast"
+# APP_KEY is a secret: wrangler secret put APP_KEY

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'chat.dart';
 import 'data.dart';
 import 'grammar.dart';
 import 'main.dart' show AboutScreen;
@@ -216,6 +217,7 @@ class _TodayTab extends StatelessWidget {
           ]),
         ),
       _section('اقتراحات ليك'),
+      tile(Icons.smart_toy_rounded, 'اتكلم مع نور 🤖', 'دردش بالإنجليزي بصوتك وهي تصحّحلك', const Color(0xFF7C4DFF), () => openChat(context)),
       if (weak > 0)
         tile(Icons.record_voice_over_rounded, 'راجع نطقك', '$weak كلمة محتاجة تتنطق أحسن', kBlue, () => shell.go(const ReviewScreen())),
       if (Progress.placementLevel.isEmpty)
@@ -299,6 +301,9 @@ class _TrainTab extends StatelessWidget {
     final weak = Progress.scores.values.where((v) => v < 80).length;
     return ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
       _header('التدريب'),
+      _section('المحادثة'),
+      tile(Icons.smart_toy_rounded, 'اتكلم مع نور بالذكاء الاصطناعي', 'مطعم • مطار • صاحب جديد • مقابلة شغل', const Color(0xFF7C4DFF),
+          () => openChat(context)),
       _section('النطق'),
       tile(Icons.record_voice_over_rounded, 'مراجعة النطق', weak > 0 ? '$weak كلمة محتاجة تتنطق أحسن' : 'الكلمات اللي غلطت فيها هتظهر هنا', kBlue,
           () => shell.go(const ReviewScreen())),

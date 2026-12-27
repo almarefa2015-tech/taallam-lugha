@@ -285,7 +285,7 @@ class Ear {
   }
 
   /// Listens once and returns what was heard (best first). Empty list = nothing heard.
-  static Future<List<Heard>> listenOnce() async {
+  static Future<List<Heard>> listenOnce({Duration listenFor = const Duration(seconds: 6), Duration pauseFor = const Duration(seconds: 2)}) async {
     if (!await init()) return [];
     final done = Completer<List<Heard>>();
     List<Heard> last = [];
@@ -302,8 +302,8 @@ class Ear {
     try {
       await _stt.listen(
         localeId: 'en_US',
-        listenFor: const Duration(seconds: 6),
-        pauseFor: const Duration(seconds: 2),
+        listenFor: listenFor,
+        pauseFor: pauseFor,
         listenOptions: SpeechListenOptions(partialResults: false, cancelOnError: true, listenMode: ListenMode.confirmation),
         onResult: (SpeechRecognitionResult r) {
           last = r.alternates.map((a) => Heard(a.recognizedWords, a.confidence)).toList();
@@ -316,7 +316,7 @@ class Ear {
       finish();
     }
     // Safety net: stop waiting a little after the listen window.
-    Timer(const Duration(seconds: 9), () async {
+    Timer(listenFor + const Duration(seconds: 3), () async {
       try {
         await _stt.stop();
       } catch (_) {}

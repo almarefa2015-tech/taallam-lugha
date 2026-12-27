@@ -1,6 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+
+import 'chat.dart' show kChatUrl;
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
@@ -346,12 +348,13 @@ class _PremiumScreenState extends State<PremiumScreen> {
           const SizedBox(height: 8),
           const Icon(Icons.workspace_premium_rounded, size: 76, color: Color(0xFFFFC94A)),
           const SizedBox(height: 8),
-          Text(on ? 'إنت مشترك 🎉' : 'افتح فيديوهات النطق',
+          Text(on ? 'إنت مشترك 🎉' : 'اشترك في «تعلم لغة» بلس',
               textAlign: TextAlign.center, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900)),
           const SizedBox(height: 16),
-          for (final f in const [
+          for (final f in [
             'فيديو لمعلّمة بتنطق كل كلمة بوضوح',
             'تقدر تبطّأ الفيديو وتشوف حركة البُق',
+            kChatUrl.isEmpty ? 'محادثة بالإنجليزي مع نور بالذكاء الاصطناعي (قريبًا)' : 'محادثة بالإنجليزي مع نور بالذكاء الاصطناعي',
             'من غير أي إعلانات في التطبيق كله',
             'كل كلمات المستويات الجاية أول ما تنزل',
           ])
