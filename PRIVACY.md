@@ -44,6 +44,7 @@ Last updated: December 2026. Published by Nile Safe Studio (NSS).
 - **Microphone:** used only while you press the record button, to recognise your pronunciation of a word. Recognition is done by the speech recognition service on your device (for example Google's), which may process audio on the device or on that provider's servers under its own privacy policy. We do not record, store or send audio to any server of ours.
 - **Progress** (scores, completed lessons and tests) is stored only on your device.
 - **Ads (free version):** shown by Google AdMob, which may collect device identifiers (Advertising ID), IP address, device information, ad interactions and approximate location, under Google's privacy policy (https://policies.google.com/privacy). Where required, a consent form is shown first. Ad content is limited to teen-appropriate ads; no sexual or dating ads. Subscribers see no ads.
-- **Subscription:** handled by Google Play. We never see or store payment details; the app only checks whether a subscription is active.
+- **Subscription (monthly or yearly):** handled by Google Play. We never see or store payment details; the app only checks whether a subscription is active.
+- **Chat with Nour (AI, subscribers):** the messages you type or say (after your phone turns speech into text) are sent to our server on Cloudflare, where an AI model writes a reply and a correction. Your voice is not sent. We do not store the conversations or link them to your name or email; a random device number is used only to limit messages per day. Please don't write personal information in the chat.
 - The app is intended for users aged 13 and over.
 - Contact: eng.khaled.musician@gmail.com
