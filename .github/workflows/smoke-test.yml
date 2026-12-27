@@ -1,0 +1,58 @@
+name: Smoke test on emulator
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Build APK"]
+    types: [completed]
+
+jobs:
+  run:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Download latest APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download latest -R ${{ github.repository }} -p app-release.apk -D .
+
+      - name: Launch app and collect logs
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          force-avd-creation: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: |
+            adb install -r app-release.apk
+            adb logcat -c
+            adb shell monkey -p com.khaled.taallam_lugha -c android.intent.category.LAUNCHER 1
+            sleep 25
+            adb exec-out screencap -p > shot1.png
+            adb shell input tap 540 2100 || true
+            sleep 6
+            adb exec-out screencap -p > shot2.png
+            adb shell pidof com.khaled.taallam_lugha > pid.txt || echo "NOT RUNNING" > pid.txt
+            adb logcat -d > logcat.txt
+            grep -n -E "FATAL EXCEPTION|AndroidRuntime|flutter|Flutter|E/DartVM|Caused by|Exception" logcat.txt | head -200 > crash.txt || true
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke
+          path: |
+            shot1.png
+            shot2.png
+            pid.txt
+            logcat.txt
+            crash.txt
