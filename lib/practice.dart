@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:video_player/video_player.dart';
 
 import 'data.dart';
+import 'monet.dart';
 import 'quiz.dart';
 import 'ui.dart';
 
@@ -17,11 +18,13 @@ class _LessonsScreenState extends State<LessonsScreen> {
   Future<void> _go(Widget page) async {
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => page));
     if (mounted) setState(() {});
+    Ads.maybeShowInterstitial();
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       appBar: appBar('دروس A1'),
       body: ListView.separated(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
@@ -77,6 +80,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
       ..sort((a, b) => Progress.scores[a.en]!.compareTo(Progress.scores[b.en]!));
     final good = Content.words.where((w) => (Progress.scores[w.en] ?? 0) >= 80).toList();
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       appBar: appBar('مراجعة النطق'),
       body: ListView(padding: const EdgeInsets.all(16), children: [
         Panel(
@@ -161,11 +165,17 @@ class _PracticeScreenState extends State<PracticeScreen> {
     _loadVideo();
   }
 
+  bool get _locked => !Premium.active.value;
+
   Future<void> _loadVideo() async {
     final old = _vc;
     _vc = null;
     _videoOk = false;
     await old?.dispose();
+    if (_locked) {
+      if (mounted) setState(() {});
+      return;
+    }
     final c = VideoPlayerController.asset(w.video);
     _vc = c;
     try {
@@ -187,7 +197,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
 
   Future<void> _play({bool slow = false}) async {
     final c = _vc;
-    if (_videoOk && c != null) {
+    if (!_locked && _videoOk && c != null) {
       try {
         await c.setPlaybackSpeed(slow ? 0.6 : 1.0);
         await c.seekTo(Duration.zero);
@@ -196,6 +206,12 @@ class _PracticeScreenState extends State<PracticeScreen> {
       } catch (_) {}
     }
     await Voice.say(w.en, slow: slow);
+  }
+
+  Future<void> _openPremium() async {
+    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PremiumScreen()));
+    if (!mounted) return;
+    await _loadVideo();
   }
 
   Future<void> _listen() async {
@@ -289,16 +305,32 @@ class _PracticeScreenState extends State<PracticeScreen> {
           Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
             Expanded(
               child: GestureDetector(
-                onTap: () => _play(),
+                onTap: _locked ? _openPremium : () => _play(),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(20),
                   child: AspectRatio(
                     aspectRatio: (_videoOk && c != null && c.value.aspectRatio > 0) ? c.value.aspectRatio : 9 / 16,
                     child: Container(
                       color: const Color(0xFF121A3A),
-                      child: (_videoOk && c != null)
-                          ? VideoPlayer(c)
-                          : const Center(child: Icon(Icons.play_circle_outline, color: kMute, size: 48)),
+                      child: _locked
+                          ? Stack(fit: StackFit.expand, children: [
+                              Image.asset(w.card, fit: BoxFit.cover, color: Colors.black.withValues(alpha: 0.55), colorBlendMode: BlendMode.darken),
+                              const Center(
+                                child: Padding(
+                                  padding: EdgeInsets.all(8),
+                                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                                    Icon(Icons.lock_rounded, color: Color(0xFFFFC94A), size: 40),
+                                    SizedBox(height: 6),
+                                    Text('فيديو النطق\nللمشتركين', textAlign: TextAlign.center, style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
+                                    SizedBox(height: 4),
+                                    Text('اضغط للاشتراك', style: TextStyle(color: kNeon, fontSize: 12)),
+                                  ]),
+                                ),
+                              ),
+                            ])
+                          : (_videoOk && c != null)
+                              ? VideoPlayer(c)
+                              : const Center(child: Icon(Icons.play_circle_outline, color: kMute, size: 48)),
                     ),
                   ),
                 ),

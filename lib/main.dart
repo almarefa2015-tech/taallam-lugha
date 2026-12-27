@@ -4,6 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'data.dart';
 import 'grammar.dart';
+import 'monet.dart';
 import 'placement.dart';
 import 'practice.dart';
 import 'quiz.dart';
@@ -62,6 +63,8 @@ class _SplashScreenState extends State<SplashScreen> {
   Future<void> _start() async {
     try {
       await Future.wait([Content.load(), Progress.load(), Future.delayed(const Duration(milliseconds: 1800))]);
+      await Premium.init().timeout(const Duration(seconds: 6), onTimeout: () {});
+      Ads.init();
       if (!mounted) return;
       Navigator.of(context).pushReplacement(PageRouteBuilder(
         pageBuilder: (_, __, ___) => const HomeScreen(),
@@ -113,6 +116,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Future<void> _go(Widget page) async {
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => page));
     if (mounted) setState(() {});
+    Ads.maybeShowInterstitial();
   }
 
   @override
@@ -120,6 +124,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final total = Content.words.length;
     final mastered = Progress.mastered;
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
@@ -154,6 +159,16 @@ class _HomeScreenState extends State<HomeScreen> {
                 const SizedBox(height: 14),
                 GlowButton(label: 'ابدأ الدروس', icon: Icons.play_arrow_rounded, onTap: () => _go(const LessonsScreen())),
               ]),
+            ),
+            const SizedBox(height: 12),
+            ValueListenableBuilder<bool>(
+              valueListenable: Premium.active,
+              builder: (_, on, __) => _tile(
+                  Icons.workspace_premium_rounded,
+                  on ? 'إنت مشترك ✅' : 'افتح فيديوهات النطق',
+                  on ? 'الفيديوهات مفتوحة ومن غير إعلانات' : 'فيديو لكل كلمة ومن غير إعلانات – 1.99\$ في الشهر',
+                  const Color(0xFFE0A82E),
+                  () => _go(const PremiumScreen())),
             ),
             if (Progress.placementLevel.isEmpty) ...[
               const SizedBox(height: 12),
@@ -270,6 +285,15 @@ class AboutScreen extends StatelessWidget {
             const SizedBox(width: 10),
             const Expanded(child: Text('الدعم والاقتراحات', style: TextStyle(fontWeight: FontWeight.w700))),
             Flexible(child: enText(kSupportEmail, size: 13, color: kMute)),
+          ]),
+        ),
+        const SizedBox(height: 10),
+        Panel(
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PremiumScreen())),
+          child: const Row(children: [
+            Icon(Icons.workspace_premium_rounded, color: Color(0xFFFFC94A)),
+            SizedBox(width: 10),
+            Expanded(child: Text('الاشتراك (فتح الفيديوهات وإلغاء الإعلانات)', style: TextStyle(fontWeight: FontWeight.w700))),
           ]),
         ),
         const SizedBox(height: 10),

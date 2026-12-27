@@ -15,6 +15,9 @@ if '<queries>' in s:
 else:
     s = s.replace('</manifest>', '    <queries>\n        ' + q + '    </queries>\n</manifest>')
 s = re.sub(r'android:label="[^"]*"', 'android:label="تعلم لغة"', s, count=1)
+admob = pathlib.Path('tools/ci/admob_app_id.txt').read_text().strip()
+if 'com.google.android.gms.ads.APPLICATION_ID' not in s:
+    s = s.replace('</application>', '    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="%s"/>\n    </application>' % admob, 1)
 m.write_text(s)
 print(s)
 

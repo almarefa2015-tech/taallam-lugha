@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import 'data.dart';
+import 'monet.dart';
 import 'ui.dart';
 
 class GrammarListScreen extends StatefulWidget {
@@ -16,6 +17,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
   Widget build(BuildContext context) {
     final g = Content.grammar;
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       appBar: appBar('الجرامر – المستوى الأول'),
       body: ListView.separated(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
@@ -41,6 +43,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
               await Navigator.of(context).push(MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l, number: k)));
               if (!mounted) return;
               setState(() {});
+              Ads.maybeShowInterstitial();
               if (Progress.grammarDone.length == g.length) {
                 await maybeAskForRating(context, 'خلّصت جرامر المستوى الأول 🎉');
               }
