@@ -22,6 +22,30 @@ const String kManageSubUrl = 'https://play.google.com/store/account/subscription
 // ---------------------------------------------------------------- subscription
 
 class Premium {
+  // Access code for Google Play reviewers (only its hash is stored here).
+  static const int _reviewHash = 535091321;
+  static DateTime? _reviewUntil;
+  static bool get _review => _reviewUntil != null && DateTime.now().isBefore(_reviewUntil!);
+
+  static int _fnv(String s) {
+    var h = 0x811c9dc5;
+    for (final b in s.codeUnits) {
+      h ^= b;
+      h = (h * 0x01000193) & 0xffffffff;
+    }
+    return h;
+  }
+
+  static Future<bool> redeem(String code) async {
+    final c = code.trim().toUpperCase().replaceAll(' ', '');
+    if (_fnv(c) != _reviewHash) return false;
+    _reviewUntil = DateTime.now().add(const Duration(days: 30));
+    final p = await SharedPreferences.getInstance();
+    await p.setString('reviewUntil', _reviewUntil!.toIso8601String());
+    await _set(true);
+    return true;
+  }
+
   static final ValueNotifier<bool> active = ValueNotifier(false);
   static ProductDetails? product;
   static String status = '';
@@ -31,6 +55,8 @@ class Premium {
   static Future<void> init() async {
     final p = await SharedPreferences.getInstance();
     active.value = p.getBool('premium') ?? false;
+    _reviewUntil = DateTime.tryParse(p.getString('reviewUntil') ?? '');
+    if (_review) active.value = true;
     try {
       if (!await _iap.isAvailable()) return;
       _sub ??= _iap.purchaseStream.listen(_onPurchases, onError: (_) {});
@@ -53,7 +79,7 @@ class Premium {
           if (pur.pendingCompletePurchase) await _iap.completePurchase(pur);
         }
       }
-      await _set(has);
+      await _set(has || _review);
     } catch (_) {}
   }
 
@@ -251,6 +277,29 @@ class PremiumScreen extends StatefulWidget {
 class _PremiumScreenState extends State<PremiumScreen> {
   bool busy = false;
 
+  Future<void> _askCode(BuildContext context) async {
+    final ctl = TextEditingController();
+    final code = await showDialog<String>(
+      context: context,
+      builder: (c) => AlertDialog(
+        backgroundColor: kCard,
+        title: const Text('اكتب الكود'),
+        content: Directionality(
+          textDirection: TextDirection.ltr,
+          child: TextField(controller: ctl, autofocus: true, textCapitalization: TextCapitalization.characters),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c), child: const Text('إلغاء')),
+          TextButton(onPressed: () => Navigator.pop(c, ctl.text), child: const Text('تفعيل')),
+        ],
+      ),
+    );
+    if (code == null || code.trim().isEmpty) return;
+    final ok = await Premium.redeem(code);
+    if (!context.mounted) return;
+    toast(context, ok ? 'تم تفعيل الفيديوهات ✅' : 'الكود غلط');
+  }
+
   @override
   Widget build(BuildContext context) {
     final price = Premium.product?.price ?? r'$1.99';
@@ -312,6 +361,10 @@ class _PremiumScreenState extends State<PremiumScreen> {
                 toast(context, Premium.active.value ? 'رجّعنا اشتراكك ✅' : 'مفيش اشتراك فعّال على الحساب ده');
               },
               child: const Text('عندي اشتراك – استرجاع', style: TextStyle(color: kNeon)),
+            ),
+            TextButton(
+              onPressed: () => _askCode(context),
+              child: const Text('عندي كود', style: TextStyle(color: kMute)),
             ),
           ] else
             GlowButton(label: 'إدارة الاشتراك أو إلغاؤه', icon: Icons.settings_rounded, onTap: () => openUrl(kManageSubUrl)),
