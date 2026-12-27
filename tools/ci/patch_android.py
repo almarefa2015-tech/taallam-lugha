@@ -62,3 +62,20 @@ elif groovy.exists():
                   'signingConfig file("upload-keystore.jks").exists() ? signingConfigs.release : signingConfigs.debug', 1)
     groovy.write_text(g)
     print(g)
+
+# --- skip the lintVital checks of plugin libraries (the lint worker crashes on CI) and give Gradle more memory
+root = pathlib.Path('android/build.gradle.kts')
+if root.exists():
+    r = root.read_text()
+    if 'lintVital' not in r:
+        r += '\nsubprojects {\n    tasks.matching { it.name.contains("lintVital") }.configureEach { enabled = false }\n}\n'
+        root.write_text(r)
+else:
+    rg = pathlib.Path('android/build.gradle')
+    if rg.exists() and 'lintVital' not in rg.read_text():
+        rg.write_text(rg.read_text() + '\nsubprojects {\n    tasks.matching { it.name.contains("lintVital") }.configureEach { enabled = false }\n}\n')
+gp = pathlib.Path('android/gradle.properties')
+props = gp.read_text() if gp.exists() else ''
+props = '\n'.join(l for l in props.splitlines() if not l.startswith('org.gradle.jvmargs'))
+props += '\norg.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g\n'
+gp.write_text(props)
