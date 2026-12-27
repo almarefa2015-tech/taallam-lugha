@@ -103,7 +103,7 @@ class Ads {
   static bool _ready = false;
   static InterstitialAd? _inter;
   static DateTime _last = DateTime.now();
-  static const _every = Duration(minutes: 5);
+  static const _every = Duration(minutes: 10);
 
   static Future<void> init() async {
     if (Premium.active.value) return;
@@ -150,7 +150,7 @@ class Ads {
     );
   }
 
-  /// Call at screen changes. Shows a full-screen ad at most once every 5 minutes.
+  /// Call at screen changes. Shows a full-screen ad at most once every 10 minutes.
   static void maybeShowInterstitial() {
     if (!enabled) return;
     final ad = _inter;
