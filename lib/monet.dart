@@ -17,7 +17,9 @@ class AdIds {
 }
 
 const String kSubId = 'pronunciation_monthly';
-const String kManageSubUrl = 'https://play.google.com/store/account/subscriptions?sku=$kSubId&package=$kPackageId';
+const String kSubYearId = 'pronunciation_yearly';
+const Set<String> kSubIds = {kSubId, kSubYearId};
+const String kManageSubUrl = 'https://play.google.com/store/account/subscriptions?package=$kPackageId';
 
 // ---------------------------------------------------------------- subscription
 
@@ -47,7 +49,8 @@ class Premium {
   }
 
   static final ValueNotifier<bool> active = ValueNotifier(false);
-  static ProductDetails? product;
+  static ProductDetails? product; // monthly
+  static ProductDetails? yearly;
   static String status = '';
   static StreamSubscription<List<PurchaseDetails>>? _sub;
   static final _iap = InAppPurchase.instance;
@@ -60,8 +63,11 @@ class Premium {
     try {
       if (!await _iap.isAvailable()) return;
       _sub ??= _iap.purchaseStream.listen(_onPurchases, onError: (_) {});
-      final r = await _iap.queryProductDetails({kSubId});
-      if (r.productDetails.isNotEmpty) product = r.productDetails.first;
+      final r = await _iap.queryProductDetails(kSubIds);
+      for (final d in r.productDetails) {
+        if (d.id == kSubId) product ??= d;
+        if (d.id == kSubYearId) yearly ??= d;
+      }
       await refresh();
     } catch (_) {}
   }
@@ -74,7 +80,7 @@ class Premium {
       if (resp.error != null) return;
       var has = false;
       for (final pur in resp.pastPurchases) {
-        if (pur.productID == kSubId) {
+        if (kSubIds.contains(pur.productID)) {
           has = true;
           if (pur.pendingCompletePurchase) await _iap.completePurchase(pur);
         }
@@ -92,7 +98,7 @@ class Premium {
 
   static Future<void> _onPurchases(List<PurchaseDetails> list) async {
     for (final pur in list) {
-      if (pur.productID != kSubId) continue;
+      if (!kSubIds.contains(pur.productID)) continue;
       if (pur.status == PurchaseStatus.purchased || pur.status == PurchaseStatus.restored) {
         await _set(true);
         status = 'تم الاشتراك ✅';
@@ -105,8 +111,8 @@ class Premium {
     }
   }
 
-  static Future<bool> buy() async {
-    final pd = product;
+  static Future<bool> buy({bool year = false}) async {
+    final pd = year ? yearly : product;
     if (pd == null) return false;
     try {
       return await _iap.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: pd));
@@ -276,6 +282,34 @@ class PremiumScreen extends StatefulWidget {
 
 class _PremiumScreenState extends State<PremiumScreen> {
   bool busy = false;
+  bool year = true;
+
+  Widget _plan({required bool selected, required String title, required String price, required String note, required VoidCallback onTap}) {
+    return GestureDetector(
+      onTap: onTap,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 180),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        decoration: BoxDecoration(
+          color: selected ? const Color(0xFF1E2766) : kCard,
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: selected ? kNeon : kLine, width: selected ? 2 : 1),
+          boxShadow: selected ? [BoxShadow(color: kPurple.withValues(alpha: 0.45), blurRadius: 16)] : null,
+        ),
+        child: Row(children: [
+          Icon(selected ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: selected ? kNeon : kMute),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(title, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+              Text(note, style: const TextStyle(color: kMute, fontSize: 13)),
+            ]),
+          ),
+          enText(price, size: 22, weight: FontWeight.w900),
+        ]),
+      ),
+    );
+  }
 
   Future<void> _askCode(BuildContext context) async {
     final ctl = TextEditingController();
@@ -302,7 +336,8 @@ class _PremiumScreenState extends State<PremiumScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final price = Premium.product?.price ?? r'$1.99';
+    final price = Premium.product?.price ?? r'$2.99';
+    final yPrice = Premium.yearly?.price ?? r'$17.99';
     return Scaffold(
       appBar: appBar('اشتراك النطق'),
       body: ValueListenableBuilder<bool>(
@@ -330,12 +365,20 @@ class _PremiumScreenState extends State<PremiumScreen> {
             ),
           const SizedBox(height: 16),
           if (!on) ...[
-            Panel(
-              color: const Color(0xFF1E2766),
-              child: Column(children: [
-                enText(price, size: 34, weight: FontWeight.w900),
-                const Text('في الشهر – تقدر تلغي في أي وقت', style: TextStyle(color: kMute)),
-              ]),
+            _plan(
+              selected: !year,
+              title: 'شهري',
+              price: price,
+              note: 'في الشهر – تقدر تلغي في أي وقت',
+              onTap: () => setState(() => year = false),
+            ),
+            const SizedBox(height: 10),
+            _plan(
+              selected: year,
+              title: 'سنوي – وفّر 50٪',
+              price: yPrice,
+              note: 'في السنة – أرخص من الشهري',
+              onTap: () => setState(() => year = true),
             ),
             const SizedBox(height: 16),
             GlowButton(
@@ -344,12 +387,12 @@ class _PremiumScreenState extends State<PremiumScreen> {
               onTap: busy
                   ? null
                   : () async {
-                      if (Premium.product == null) {
+                      if ((year ? Premium.yearly : Premium.product) == null) {
                         toast(context, 'الاشتراك مش متاح دلوقتي. اتأكد إنك مسجّل في جوجل بلاي ومتصل بالإنترنت.');
                         return;
                       }
                       setState(() => busy = true);
-                      await Premium.buy();
+                      await Premium.buy(year: year);
                       if (mounted) setState(() => busy = false);
                     },
             ),
@@ -370,7 +413,7 @@ class _PremiumScreenState extends State<PremiumScreen> {
             GlowButton(label: 'إدارة الاشتراك أو إلغاؤه', icon: Icons.settings_rounded, onTap: () => openUrl(kManageSubUrl)),
           const SizedBox(height: 14),
           const Text(
-            'الاشتراك بيتجدد تلقائيًا كل شهر من حسابك في جوجل بلاي، وتقدر تلغيه في أي وقت من إعدادات جوجل بلاي.',
+            'الاشتراك بيتجدد تلقائيًا كل شهر أو كل سنة (حسب اللي اخترته) من حسابك في جوجل بلاي، وتقدر تلغيه في أي وقت من إعدادات جوجل بلاي.',
             textAlign: TextAlign.center,
             style: TextStyle(color: kMute, fontSize: 13),
           ),

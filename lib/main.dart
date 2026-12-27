@@ -166,7 +166,7 @@ class _HomeScreenState extends State<HomeScreen> {
               builder: (_, on, __) => _tile(
                   Icons.workspace_premium_rounded,
                   on ? 'إنت مشترك ✅' : 'افتح فيديوهات النطق',
-                  on ? 'الفيديوهات مفتوحة ومن غير إعلانات' : 'فيديو لكل كلمة ومن غير إعلانات – 1.99\$ في الشهر',
+                  on ? 'الفيديوهات مفتوحة ومن غير إعلانات' : 'فيديو لكل كلمة ومن غير إعلانات – اشتراك شهري أو سنوي',
                   const Color(0xFFE0A82E),
                   () => _go(const PremiumScreen())),
             ),
