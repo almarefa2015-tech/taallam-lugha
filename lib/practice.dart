@@ -330,18 +330,50 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       color: const Color(0xFF061033),
                       child: _locked
                           ? Stack(fit: StackFit.expand, children: [
-                              Image.asset(w.card, fit: BoxFit.cover, color: Colors.black.withValues(alpha: 0.55), colorBlendMode: BlendMode.darken),
-                              const Center(
-                                child: Padding(
-                                  padding: EdgeInsets.all(8),
-                                  child: Column(mainAxisSize: MainAxisSize.min, children: [
-                                    Icon(Icons.lock_rounded, color: Color(0xFFFFC94A), size: 40),
-                                    SizedBox(height: 6),
-                                    Text('فيديو النطق\nللمشتركين', textAlign: TextAlign.center, style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
-                                    SizedBox(height: 4),
-                                    Text('اضغط للاشتراك', style: TextStyle(color: kNeon, fontSize: 12)),
+                              Image.asset(w.thumb, fit: BoxFit.cover),
+                              const DecoratedBox(
+                                decoration: BoxDecoration(
+                                  gradient: LinearGradient(
+                                    begin: Alignment.topCenter,
+                                    end: Alignment.bottomCenter,
+                                    colors: [Color(0x22000000), Color(0x66000000), Color(0xDD02061A)],
+                                    stops: [0, 0.55, 1],
+                                  ),
+                                ),
+                              ),
+                              Center(
+                                child: Container(
+                                  width: 62,
+                                  height: 62,
+                                  decoration: BoxDecoration(
+                                    shape: BoxShape.circle,
+                                    color: Colors.black.withValues(alpha: 0.45),
+                                    border: Border.all(color: Colors.white.withValues(alpha: 0.85), width: 2),
+                                    boxShadow: [BoxShadow(color: kBlue.withValues(alpha: 0.6), blurRadius: 18)],
+                                  ),
+                                  child: const Icon(Icons.play_arrow_rounded, color: Colors.white, size: 40),
+                                ),
+                              ),
+                              Positioned(
+                                top: 8,
+                                left: 8,
+                                child: Container(
+                                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                                  decoration: BoxDecoration(color: const Color(0xFFFFC94A), borderRadius: BorderRadius.circular(12)),
+                                  child: const Row(mainAxisSize: MainAxisSize.min, children: [
+                                    Icon(Icons.lock_rounded, size: 14, color: Color(0xFF2A1A00)),
+                                    SizedBox(width: 3),
+                                    Text('للمشتركين', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w900, color: Color(0xFF2A1A00))),
                                   ]),
                                 ),
+                              ),
+                              const Positioned(
+                                left: 6,
+                                right: 6,
+                                bottom: 10,
+                                child: Text('شوف المعلّمة وهي بتنطق\nاضغط للاشتراك',
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12.5, height: 1.4)),
                               ),
                             ])
                           : (_videoOk && c != null)

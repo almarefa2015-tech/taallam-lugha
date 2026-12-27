@@ -17,6 +17,7 @@ class Word {
       );
   String get card => 'assets/cards/a1/$file.webp';
   String get video => 'assets/videos/a1/$file.mp4';
+  String get thumb => 'assets/thumbs/a1/$file.webp'; // still of the teacher, shown when locked
 }
 
 class Lesson {
