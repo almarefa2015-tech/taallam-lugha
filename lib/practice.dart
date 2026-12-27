@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:video_player/video_player.dart';
 
 import 'data.dart';
+import 'feedback.dart';
 import 'monet.dart';
 import 'quiz.dart';
 import 'ui.dart';
@@ -9,7 +10,8 @@ import 'ui.dart';
 // ---------------------------------------------------------------- lessons list
 
 class LessonsScreen extends StatefulWidget {
-  const LessonsScreen({super.key});
+  final bool embedded;
+  const LessonsScreen({super.key, this.embedded = false});
   @override
   State<LessonsScreen> createState() => _LessonsScreenState();
 }
@@ -23,10 +25,7 @@ class _LessonsScreenState extends State<LessonsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      bottomNavigationBar: const AdBanner(),
-      appBar: appBar('دروس A1'),
-      body: ListView.separated(
+    final body = ListView.separated(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         itemCount: Content.lessons.length,
         separatorBuilder: (_, __) => const SizedBox(height: 10),
@@ -34,7 +33,10 @@ class _LessonsScreenState extends State<LessonsScreen> {
           final l = Content.lessons[i];
           final m = Progress.lessonMastered(l);
           final quiz = Progress.lessonQuiz['$i'];
+          final isNext = i == Progress.nextLesson;
+          final done = m == l.words.length;
           return Panel(
+            color: isNext ? const Color(0xE60F2A70) : null,
             onTap: () => _go(PracticeScreen(words: l.words, title: 'درس ${i + 1}: ${l.title}', lesson: l)),
             child: Row(children: [
               ClipRRect(
@@ -44,7 +46,17 @@ class _LessonsScreenState extends State<LessonsScreen> {
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('درس ${i + 1}: ${l.title}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+                  Row(children: [
+                    Flexible(child: Text('درس ${i + 1}: ${l.title}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800))),
+                    if (done) const Padding(padding: EdgeInsets.only(right: 6), child: Icon(Icons.check_circle_rounded, color: kGood, size: 18)),
+                    if (isNext && !done)
+                      Container(
+                        margin: const EdgeInsets.only(right: 6),
+                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                        decoration: BoxDecoration(color: kBlue, borderRadius: BorderRadius.circular(10)),
+                        child: const Text('كمّل هنا', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: Colors.white)),
+                      ),
+                  ]),
                   const SizedBox(height: 4),
                   Text('$m من ${l.words.length} كلمات${quiz != null ? ' · الاختبار $quiz%' : ''}',
                       style: const TextStyle(color: kMute, fontSize: 13)),
@@ -60,8 +72,9 @@ class _LessonsScreenState extends State<LessonsScreen> {
             ]),
           );
         },
-      ),
-    );
+      );
+    if (widget.embedded) return body;
+    return Scaffold(bottomNavigationBar: const AdBanner(), appBar: appBar('دروس A1'), body: body);
   }
 }
 
@@ -155,6 +168,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
   bool _listening = false;
   int? _score;
   String _heard = '';
+  PronFeedback _fb = PronFeedback.none;
   String _hint = 'اسمع الكلمة، وبعدين دوس على الميكروفون وقولها';
 
   Word get w => widget.words[i];
@@ -249,6 +263,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
       _listening = false;
       _score = s;
       _heard = heard.first.text;
+      _fb = analyse(w.en, heard.map((h) => h.text).toList(), s);
       _hint = '';
     });
   }
@@ -264,6 +279,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
       i = n;
       _score = null;
       _heard = '';
+      _fb = PronFeedback.none;
       _hint = 'اسمع الكلمة، وبعدين دوس على الميكروفون وقولها';
     });
     await _loadVideo();
@@ -311,7 +327,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                   child: AspectRatio(
                     aspectRatio: (_videoOk && c != null && c.value.aspectRatio > 0) ? c.value.aspectRatio : 9 / 16,
                     child: Container(
-                      color: const Color(0xFF121A3A),
+                      color: const Color(0xFF061033),
                       child: _locked
                           ? Stack(fit: StackFit.expand, children: [
                               Image.asset(w.card, fit: BoxFit.cover, color: Colors.black.withValues(alpha: 0.55), colorBlendMode: BlendMode.darken),
@@ -351,7 +367,8 @@ class _PracticeScreenState extends State<PracticeScreen> {
             ),
           ]),
           const SizedBox(height: 16),
-          enText(w.en, size: 42, weight: FontWeight.w800),
+          _markedWord(),
+          if (w.ipa.isNotEmpty) enText(w.ipa, size: 17, weight: FontWeight.w500, color: kNeon),
           const SizedBox(height: 2),
           Text(w.ar, textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: kBlue)),
           const SizedBox(height: 16),
@@ -368,24 +385,56 @@ class _PracticeScreenState extends State<PracticeScreen> {
           const SizedBox(height: 16),
           Row(children: [
             Expanded(
-              child: OutlinedButton(
-                onPressed: i == 0 ? null : () => _move(-1),
+              child: OutlinedButton.icon(
+                onPressed: () => _move(1),
+                icon: const Icon(Icons.skip_next_rounded),
+                label: Text(i == widget.words.length - 1 ? 'إنهاء' : 'تخطّي', style: const TextStyle(fontWeight: FontWeight.w700)),
                 style: OutlinedButton.styleFrom(
                   foregroundColor: kInk,
                   side: const BorderSide(color: kLine),
                   padding: const EdgeInsets.symmetric(vertical: 15),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
                 ),
-                child: const Text('السابقة', style: TextStyle(fontWeight: FontWeight.w700)),
               ),
             ),
             const SizedBox(width: 10),
             Expanded(
               flex: 2,
-              child: GlowButton(label: i == widget.words.length - 1 ? 'إنهاء' : 'الكلمة التالية', onTap: () => _move(1)),
+              child: (_score != null && _score! < 80)
+                  ? GlowButton(label: 'أعد المحاولة', icon: Icons.replay_rounded, onTap: _listen)
+                  : GlowButton(
+                      label: i == widget.words.length - 1 ? 'إنهاء' : 'الكلمة التالية',
+                      icon: Icons.arrow_back_rounded,
+                      onTap: () => _move(1)),
             ),
           ]),
+          if (i > 0)
+            TextButton(onPressed: () => _move(-1), child: const Text('الكلمة السابقة', style: TextStyle(color: kMute))),
         ]),
+      ),
+    );
+  }
+
+  Widget _markedWord() {
+    final marks = _score != null && _score! < 80 ? _fb.marks : const <int>{};
+    final ok = _score != null && _score! >= 80;
+    return Directionality(
+      textDirection: TextDirection.ltr,
+      child: Text.rich(
+        TextSpan(children: [
+          for (var k = 0; k < w.en.length; k++)
+            TextSpan(
+              text: w.en[k],
+              style: TextStyle(
+                color: marks.contains(k) ? kBad : (ok ? kGood : kInk),
+                decoration: marks.contains(k) ? TextDecoration.underline : null,
+                decorationColor: kBad,
+                decorationThickness: 2.5,
+              ),
+            ),
+        ]),
+        textAlign: TextAlign.center,
+        style: const TextStyle(fontSize: 42, fontWeight: FontWeight.w800),
       ),
     );
   }
@@ -393,26 +442,73 @@ class _PracticeScreenState extends State<PracticeScreen> {
   Widget _result(int s) {
     final ok = s >= 80, mid = s >= 55;
     final col = ok ? kGood : (mid ? kWarn : kBad);
-    return Panel(
-      child: Row(children: [
-        SizedBox(
-          width: 70,
-          height: 70,
-          child: Stack(alignment: Alignment.center, children: [
-            CircularProgressIndicator(value: s / 100, strokeWidth: 8, color: col, backgroundColor: kCard2),
-            Text('$s', style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900)),
-          ]),
+    final title = ok ? 'ممتاز! نطقك صح' : (mid ? 'قريب جدًا' : 'غير صحيح');
+    final icon = ok ? Icons.check_circle_rounded : (mid ? Icons.error_rounded : Icons.cancel_rounded);
+    return Container(
+      margin: const EdgeInsets.only(top: 4),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: const Color(0xF0EEF3FF),
+        borderRadius: BorderRadius.circular(22),
+        boxShadow: [BoxShadow(color: col.withValues(alpha: 0.45), blurRadius: 22)],
+      ),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Icon(icon, color: col == kWarn ? const Color(0xFFE08A3C) : (ok ? const Color(0xFF12A577) : const Color(0xFFE0384F)), size: 30),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(title,
+                style: TextStyle(
+                    fontSize: 21,
+                    fontWeight: FontWeight.w900,
+                    color: ok ? const Color(0xFF12A577) : (mid ? const Color(0xFFD9772A) : const Color(0xFFE0384F)))),
+          ),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+            decoration: BoxDecoration(color: col.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(14)),
+            child: Text('$s / 100', style: const TextStyle(fontWeight: FontWeight.w900, color: Color(0xFF14204A))),
+          ),
+        ]),
+        const SizedBox(height: 10),
+        if (!ok && _fb.sound.isNotEmpty && _fb.sound.startsWith('/'))
+          Padding(
+            padding: const EdgeInsets.only(bottom: 4),
+            child: enText('الصوت: ${_fb.sound}', size: 15, weight: FontWeight.w800, color: const Color(0xFF2456D6), align: TextAlign.start),
+          ),
+        Text(
+          ok ? 'برافو! كمّل على الكلمة اللي بعدها.' : _fb.tip,
+          style: const TextStyle(fontSize: 16, height: 1.5, color: Color(0xFF1B2447)),
         ),
-        const SizedBox(width: 14),
-        Expanded(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(ok ? 'ممتاز! نطقك واضح 👏' : (mid ? 'قريب جدًا!' : 'حاول تاني'),
-                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: col)),
-            if (_heard.isNotEmpty) Text('سمعتك بتقول: $_heard', style: const TextStyle(color: kMute)),
-            if (!ok) const Text('اسمعها ببطء وركّز على حركة بُق المعلّمة.', style: TextStyle(color: kMute)),
+        if (_heard.isNotEmpty) ...[
+          const Divider(height: 22, color: Color(0xFFCCD5EE)),
+          Row(children: [
+            const Text('سمعتك بتقول: ', style: TextStyle(color: Color(0xFF5A6690))),
+            Flexible(child: enText(_heard, size: 16, weight: FontWeight.w700, color: const Color(0xFF14204A), align: TextAlign.start)),
           ]),
-        ),
+        ],
+        if (!ok) ...[
+          const SizedBox(height: 10),
+          Row(children: [
+            _miniBtn(Icons.volume_up_rounded, 'اسمع', () => _play()),
+            const SizedBox(width: 8),
+            _miniBtn(Icons.slow_motion_video_rounded, 'ببطء', () => _play(slow: true)),
+          ]),
+        ],
       ]),
     );
   }
+
+  Widget _miniBtn(IconData ic, String t, VoidCallback onTap) => InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(14),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+          decoration: BoxDecoration(border: Border.all(color: const Color(0xFF2F6BFF)), borderRadius: BorderRadius.circular(14)),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            Icon(ic, color: const Color(0xFF2F6BFF), size: 20),
+            const SizedBox(width: 6),
+            Text(t, style: const TextStyle(color: Color(0xFF2F6BFF), fontWeight: FontWeight.w800)),
+          ]),
+        ),
+      );
 }

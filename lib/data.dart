@@ -136,6 +136,21 @@ class Progress {
   static String placementLevel = '';
   static bool rated = false;
   static int xp = 0;
+  // learner plan (asked on first launch)
+  static bool onboarded = false;
+  static String goal = ''; // why they learn
+  static String selfLevel = ''; // level they picked
+  static int dailyMinutes = 10;
+  // daily habit
+  static int streak = 0;
+  static String lastDay = '';
+  static int todayWords = 0;
+
+  static int get dailyTarget => dailyMinutes; // about one word a minute
+  static String get _today {
+    final n = DateTime.now();
+    return '${n.year}-${n.month}-${n.day}';
+  }
 
   static Future<void> load() async {
     _p = await SharedPreferences.getInstance();
@@ -146,6 +161,44 @@ class Progress {
     placementLevel = _p.getString('placementLevel') ?? '';
     rated = _p.getBool('rated') ?? false;
     xp = _p.getInt('xp') ?? 0;
+    onboarded = _p.getBool('onboarded') ?? false;
+    goal = _p.getString('goal') ?? '';
+    selfLevel = _p.getString('selfLevel') ?? '';
+    dailyMinutes = _p.getInt('dailyMinutes') ?? 10;
+    streak = _p.getInt('streak') ?? 0;
+    lastDay = _p.getString('lastDay') ?? '';
+    todayWords = lastDay == _today ? (_p.getInt('todayWords') ?? 0) : 0;
+    if (lastDay.isNotEmpty && lastDay != _today && lastDay != _yesterday) streak = 0;
+  }
+
+  static String get _yesterday {
+    final n = DateTime.now().subtract(const Duration(days: 1));
+    return '${n.year}-${n.month}-${n.day}';
+  }
+
+  static Future<void> savePlan({required String goal, required String level, required int minutes}) async {
+    Progress.goal = goal;
+    selfLevel = level;
+    dailyMinutes = minutes;
+    onboarded = true;
+    await _p.setString('goal', goal);
+    await _p.setString('selfLevel', level);
+    await _p.setInt('dailyMinutes', minutes);
+    await _p.setBool('onboarded', true);
+  }
+
+  /// Counts one practiced word for today's goal and keeps the day streak.
+  static Future<void> _touch() async {
+    final t = _today;
+    if (lastDay != t) {
+      streak = lastDay == _yesterday ? streak + 1 : 1;
+      lastDay = t;
+      todayWords = 0;
+    }
+    todayWords++;
+    await _p.setInt('streak', streak);
+    await _p.setString('lastDay', lastDay);
+    await _p.setInt('todayWords', todayWords);
   }
 
   static Map<String, int> _decodeMap(String? s) {
@@ -161,6 +214,7 @@ class Progress {
     final old = scores[word] ?? -1;
     if (score > old) scores[word] = score;
     if (score >= 80 && old < 80) xp += 10;
+    await _touch();
     await _p.setString('scores', jsonEncode(scores));
     await _p.setInt('xp', xp);
   }
@@ -196,4 +250,13 @@ class Progress {
 
   static int lessonMastered(Lesson l) => l.words.where((w) => (scores[w.en] ?? 0) >= 80).length;
   static int get mastered => scores.values.where((v) => v >= 80).length;
+
+  /// First lesson that still has words not said well yet.
+  static int get nextLesson {
+    final ls = Content.lessons;
+    for (var i = 0; i < ls.length; i++) {
+      if (lessonMastered(ls[i]) < ls[i].words.length) return i;
+    }
+    return 0;
+  }
 }

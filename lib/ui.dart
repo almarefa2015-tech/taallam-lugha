@@ -16,18 +16,77 @@ const String kPlayUrl = 'https://play.google.com/store/apps/details?id=$kPackage
 const String kSupportEmail = 'eng.khaled.musician@gmail.com';
 const String kPrivacyUrl = 'https://github.com/almarefa2015-tech/taallam-lugha/blob/main/PRIVACY.md';
 
-const Color kBg = Color(0xFF0D1428);
-const Color kCard = Color(0xFF151F3A);
-const Color kCard2 = Color(0xFF1C2A4D);
-const Color kInk = Color(0xFFE9EDFB);
-const Color kMute = Color(0xFFA3ACC9);
-const Color kBlue = Color(0xFF3FA9FF);
-const Color kNeon = Color(0xFF8FD4FF);
+// Deep night background with glowing electric blue (like a blue nebula).
+const Color kBg = Color(0xFF02061A);
+const Color kCard = Color(0xD90A1638); // glassy dark navy, lets the glow through a little
+const Color kCard2 = Color(0xFF10245A);
+const Color kInk = Color(0xFFEAF1FF);
+const Color kMute = Color(0xFF9DB0D8);
+const Color kBlue = Color(0xFF3D7BFF);
+const Color kNeon = Color(0xFF8CC4FF);
 const Color kPurple = Color(0xFFA855F7);
 const Color kGood = Color(0xFF34D399);
 const Color kWarn = Color(0xFFFFB38A);
-const Color kBad = Color(0xFFFF8A9A);
-const Color kLine = Color(0xFF26355E);
+const Color kBad = Color(0xFFFF6B81);
+const Color kLine = Color(0xFF1D3E86);
+
+/// Full-screen glowing blue night background, drawn once behind every screen.
+class GlowBackground extends StatelessWidget {
+  final Widget child;
+  const GlowBackground({super.key, required this.child});
+
+  static Widget _glow(Alignment a, double r, Color c) => Positioned.fill(
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: RadialGradient(center: a, radius: r, colors: [c, c.withValues(alpha: 0)], stops: const [0, 1]),
+          ),
+        ),
+      );
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(children: [
+      const Positioned.fill(
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [Color(0xFF01030E), Color(0xFF030B2A), Color(0xFF01040F)],
+            ),
+          ),
+        ),
+      ),
+      _glow(const Alignment(-0.9, -0.55), 0.9, const Color(0x552158FF)),
+      _glow(const Alignment(0.95, 0.15), 0.8, const Color(0x44215BD6)),
+      _glow(const Alignment(-0.2, 0.95), 0.9, const Color(0x55275CE8)),
+      _glow(const Alignment(0.1, 0.55), 0.35, const Color(0x336FA8FF)),
+      const Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: _Sparkles()))),
+      Positioned.fill(child: child),
+    ]);
+  }
+}
+
+class _Sparkles extends CustomPainter {
+  const _Sparkles();
+  @override
+  void paint(Canvas canvas, Size size) {
+    final r = Random(7);
+    final p = Paint();
+    for (var i = 0; i < 70; i++) {
+      final o = Offset(r.nextDouble() * size.width, r.nextDouble() * size.height);
+      final big = r.nextDouble() < 0.15;
+      final a = 0.25 + r.nextDouble() * 0.6;
+      p
+        ..color = const Color(0xFFBFDBFF).withValues(alpha: a)
+        ..maskFilter = big ? const MaskFilter.blur(BlurStyle.normal, 2.5) : null;
+      canvas.drawCircle(o, big ? 2.2 : 0.9 + r.nextDouble() * 0.8, p);
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
 
 const LinearGradient kButtonGradient = LinearGradient(
   begin: Alignment.topCenter,
@@ -128,11 +187,17 @@ class Panel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: color ?? kCard,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20), side: const BorderSide(color: kLine)),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(onTap: onTap, child: Padding(padding: padding, child: child)),
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        boxShadow: [BoxShadow(color: kBlue.withValues(alpha: 0.18), blurRadius: 18)],
+      ),
+      child: Material(
+        color: color ?? kCard,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20), side: const BorderSide(color: kLine)),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(onTap: onTap, child: Padding(padding: padding, child: child)),
+      ),
     );
   }
 }
@@ -354,7 +419,9 @@ void toast(BuildContext context, String msg) {
 
 PreferredSizeWidget appBar(String title, {List<Widget>? actions}) => AppBar(
       title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800)),
-      backgroundColor: kBg,
+      backgroundColor: Colors.transparent,
+      surfaceTintColor: Colors.transparent,
+      scrolledUnderElevation: 0,
       foregroundColor: kInk,
       elevation: 0,
       centerTitle: true,

@@ -291,7 +291,7 @@ class _PremiumScreenState extends State<PremiumScreen> {
         duration: const Duration(milliseconds: 180),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         decoration: BoxDecoration(
-          color: selected ? const Color(0xFF1E2766) : kCard,
+          color: selected ? const Color(0xE60F2A70) : kCard,
           borderRadius: BorderRadius.circular(18),
           border: Border.all(color: selected ? kNeon : kLine, width: selected ? 2 : 1),
           boxShadow: selected ? [BoxShadow(color: kPurple.withValues(alpha: 0.45), blurRadius: 16)] : null,

@@ -7,7 +7,8 @@ import 'monet.dart';
 import 'ui.dart';
 
 class GrammarListScreen extends StatefulWidget {
-  const GrammarListScreen({super.key});
+  final bool embedded;
+  const GrammarListScreen({super.key, this.embedded = false});
   @override
   State<GrammarListScreen> createState() => _GrammarListScreenState();
 }
@@ -16,17 +17,14 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
   @override
   Widget build(BuildContext context) {
     final g = Content.grammar;
-    return Scaffold(
-      bottomNavigationBar: const AdBanner(),
-      appBar: appBar('الجرامر – المستوى الأول'),
-      body: ListView.separated(
+    final body = ListView.separated(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         itemCount: g.length + 1,
         separatorBuilder: (_, __) => const SizedBox(height: 10),
         itemBuilder: (_, k) {
           if (k == 0) {
             return Panel(
-              color: const Color(0xFF1E2766),
+              color: const Color(0xE60F2A70),
               child: Column(children: [
                 Text('${Progress.grammarDone.length} من ${g.length} درس', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
                 const SizedBox(height: 8),
@@ -64,8 +62,9 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
             ]),
           );
         },
-      ),
-    );
+      );
+    if (widget.embedded) return body;
+    return Scaffold(bottomNavigationBar: const AdBanner(), appBar: appBar('الجرامر – المستوى الأول'), body: body);
   }
 }
 
