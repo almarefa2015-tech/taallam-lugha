@@ -25,6 +25,9 @@ print(s)
 for d in ['mdpi', 'hdpi', 'xhdpi', 'xxhdpi', 'xxxhdpi']:
     shutil.copy(f'tools/ci/icon/ic_launcher_{d}.png', f'android/app/src/main/res/mipmap-{d}/ic_launcher.png')
 
+# --- R8 keep rules (WorkManager database)
+shutil.copy('tools/ci/proguard-rules.pro', 'android/app/proguard-rules.pro')
+
 # --- release signing (used only when the keystore file exists in CI)
 kts = pathlib.Path('android/app/build.gradle.kts')
 groovy = pathlib.Path('android/app/build.gradle')
@@ -43,6 +46,8 @@ if kts.exists():
     g = g.replace('    buildTypes {', block, 1)
     g = g.replace('signingConfig = signingConfigs.getByName("debug")',
                   'signingConfig = if (file("upload-keystore.jks").exists()) signingConfigs.getByName("release") else signingConfigs.getByName("debug")', 1)
+    g = g.replace('signingConfig = if (file("upload-keystore.jks").exists())',
+                  'proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")\n            signingConfig = if (file("upload-keystore.jks").exists())', 1)
     kts.write_text(g)
     print(g)
 elif groovy.exists():
@@ -60,6 +65,8 @@ elif groovy.exists():
     g = g.replace('    buildTypes {', block, 1)
     g = g.replace('signingConfig signingConfigs.debug',
                   'signingConfig file("upload-keystore.jks").exists() ? signingConfigs.release : signingConfigs.debug', 1)
+    g = g.replace('signingConfig file("upload-keystore.jks")',
+                  'proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"\n            signingConfig file("upload-keystore.jks")', 1)
     groovy.write_text(g)
     print(g)
 
