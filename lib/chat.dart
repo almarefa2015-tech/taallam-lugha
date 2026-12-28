@@ -8,8 +8,7 @@ import 'monet.dart';
 import 'ui.dart';
 
 /// Server that talks to the AI model (Cloudflare Worker in /worker). Empty = not live yet.
-const String kChatUrl = '';
-const String kChatKey = 'L90iQ5hXD6GnewLtTICO9YyEhNOP1sA-';
+const String kChatUrl = 'https://taallam-chat.almarefa2015.workers.dev';
 const int kChatDailyLimit = 30; // learner messages per day
 
 class Scenario {
@@ -185,7 +184,7 @@ class _ChatScreenState extends State<ChatScreen> {
       final req = await client.postUrl(Uri.parse('$kChatUrl/chat'));
       req.headers
         ..contentType = ContentType.json
-        ..set('x-app-key', kChatKey)
+        ..set('x-app', 'com.khaled.taallam_lugha')
         ..set('x-device', device);
       req.add(utf8.encode(jsonEncode({'scenario': widget.scenario.id, 'level': 'A1', 'messages': history})));
       final res = await req.close().timeout(const Duration(seconds: 30));

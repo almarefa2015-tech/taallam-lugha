@@ -13,4 +13,3 @@ simple = { limit = 12, period = 60 }
 
 [vars]
 MODEL = "@cf/meta/llama-3.1-8b-instruct-fast"
-# APP_KEY is a secret: wrangler secret put APP_KEY

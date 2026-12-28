@@ -2,6 +2,11 @@
 // The app sends the chat so far; we answer as a friendly English tutor and
 // add a short correction in Egyptian Arabic for the learner's last message.
 
+const APP_ID = "com.khaled.taallam_lugha";
+const DEFAULT_MODEL = "@cf/meta/llama-3.1-8b-instruct-fast";
+// Better at Arabic explanations; only writes one short line.
+const CORRECTOR_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+
 const SCENARIOS = {
   free: "a friendly everyday chat about the learner's day, hobbies and family",
   restaurant: "the learner is a customer ordering food at a restaurant; you are the waiter",
@@ -20,11 +25,14 @@ Learner level: ${level || "A1"} (beginner). Use very simple, common words and sh
 Rules:
 - Reply in English only, at most 2 short sentences, and end with one easy question so the chat continues.
 - Stay in the role-play. Keep everything friendly and suitable for teenagers: no romance, no adult, violent or political topics. If the learner asks for such things, politely change the topic back to the role-play.
-- Never ask for personal data like phone numbers, addresses or passwords.
-After your reply write a line with exactly "###" and then judge ONLY the learner's last message:
-- If it has an English mistake, write the corrected sentence, then " — " and a very short explanation in Egyptian Arabic.
-- If it is correct, write only "OK".`;
+- Never ask for personal data like phone numbers, addresses or passwords.`;
 }
+
+const CORRECTOR = `You are a strict English teacher for Arabic-speaking beginners.
+You get ONE sentence written or spoken by a learner. Check grammar, verb forms, plurals, articles and word choice. Ignore capital letters and punctuation.
+If it is fully correct, answer exactly: OK
+If not, answer in ONE line: the corrected sentence, then " — ", then a very short explanation in Egyptian Arabic (Arabic letters).
+Examples:\n"I wants a pizza" -> I want a pizza — مع I بنقول want من غير s.\n"yesterday I go to school" -> Yesterday I went to school — مع yesterday بنستخدم الماضي went.\n"I would like a burger, please" -> OK`;
 
 function json(obj, status = 200) {
   return new Response(JSON.stringify(obj), {
@@ -38,12 +46,15 @@ export default {
     const url = new URL(request.url);
     if (request.method === "GET" && url.pathname === "/") return json({ ok: true });
     if (request.method !== "POST" || url.pathname !== "/chat") return json({ error: "not found" }, 404);
-    if (!env.APP_KEY || request.headers.get("x-app-key") !== env.APP_KEY) return json({ error: "forbidden" }, 403);
+    // Only our Android app calls this (a simple check, the real protection is the rate limit).
+    if (request.headers.get("x-app") !== APP_ID) return json({ error: "forbidden" }, 403);
 
     const device = (request.headers.get("x-device") || "").slice(0, 64);
     const ip = request.headers.get("cf-connecting-ip") || "";
-    const { success } = await env.LIMITER.limit({ key: device || ip });
-    if (!success) return json({ error: "slow down" }, 429);
+    if (env.LIMITER) {
+      const { success } = await env.LIMITER.limit({ key: device || ip });
+      if (!success) return json({ error: "slow down" }, 429);
+    }
 
     let body;
     try {
@@ -60,18 +71,34 @@ export default {
     }
     if (messages.length < 2) messages.push({ role: "user", content: "Hi!" });
 
-    let text = "";
+    const last = [...messages].reverse().find((m) => m.role === "user");
+    const model = env.MODEL || DEFAULT_MODEL;
+    let reply = "", correction = "";
     try {
-      const out = await env.AI.run(env.MODEL, { messages, max_tokens: 220, temperature: 0.6 });
-      text = (out && (out.response ?? out.result?.response)) || "";
+      const [a, b] = await Promise.all([
+        env.AI.run(model, { messages, max_tokens: 120, temperature: 0.6 }),
+        last && last.content !== "Hi!"
+          ? env.AI.run(env.CORRECTOR_MODEL || CORRECTOR_MODEL, {
+              messages: [
+                { role: "system", content: CORRECTOR },
+                { role: "user", content: last.content },
+              ],
+              max_tokens: 120,
+              temperature: 0,
+            })
+          : Promise.resolve(null),
+      ]);
+      reply = String((a && (a.response ?? a.result?.response ?? a.choices?.[0]?.message?.content)) || "").trim();
+      correction = String((b && (b.response ?? b.result?.response ?? b.choices?.[0]?.message?.content)) || "").trim();
     } catch (e) {
-      return json({ error: "ai busy" }, 503);
+      return json({ error: "ai busy", detail: String(e && e.message || e).slice(0, 200) }, 503);
     }
-
-    const [replyPart, ...rest] = String(text).split("###");
-    const reply = replyPart.trim() || "Sorry, can you say that again?";
-    let correction = rest.join(" ").trim();
-    if (/^ok\.?$/i.test(correction)) correction = "";
+    if (!reply) reply = "Sorry, can you say that again?";
+    correction = correction.split("\n")[0].replace(/^["']|["']$/g, "").trim();
+    if (/^ok\b/i.test(correction) || correction.length < 3) correction = "";
+    // Same words as the learner wrote (only punctuation or capitals changed) = no real mistake.
+    const norm = (t) => t.toLowerCase().replace(/[^a-z' ]/g, " ").replace(/\s+/g, " ").trim();
+    if (correction && last && norm(correction.split("—")[0]) === norm(last.content)) correction = "";
     return json({ reply, correction });
   },
 };
