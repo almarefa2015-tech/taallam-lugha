@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -14,8 +15,13 @@ import 'ui.dart';
 // Google's official test IDs until the real AdMob units are created.
 // Replace these (and tools/ci/admob_app_id.txt) with the real ones from AdMob.
 class AdIds {
-  static const banner = 'ca-app-pub-3940256099942544/6300978111';
-  static const interstitial = 'ca-app-pub-3940256099942544/1033173712';
+  // Real units in release builds; Google's test units while developing.
+  static const banner = kReleaseMode
+      ? 'ca-app-pub-2190356904946294/5261827585'
+      : 'ca-app-pub-3940256099942544/6300978111';
+  static const interstitial = kReleaseMode
+      ? 'ca-app-pub-2190356904946294/4627402764'
+      : 'ca-app-pub-3940256099942544/1033173712';
 }
 
 const String kSubId = 'pronunciation_monthly';
