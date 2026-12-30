@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:video_player/video_player.dart';
 
 import 'data.dart';
 import 'monet.dart';
@@ -53,53 +54,89 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen> {
   String? error;
+  VideoPlayerController? _intro;
+  bool _introReady = false;
+  bool _gone = false;
 
   @override
   void initState() {
     super.initState();
+    _playIntro();
     _start();
+  }
+
+  // NSS animated logo (about 3 s, silent). If it can't play, the still logo shows instead.
+  Future<void> _playIntro() async {
+    final c = VideoPlayerController.asset('assets/intro/nss_intro.mp4');
+    _intro = c;
+    try {
+      await c.initialize().timeout(const Duration(seconds: 3));
+      await c.setVolume(0);
+      if (!mounted) return;
+      setState(() => _introReady = true);
+      await c.play();
+    } catch (_) {
+      // keep the still logo
+    }
+  }
+
+  Future<void> _waitIntroEnd() async {
+    final c = _intro;
+    final deadline = DateTime.now().add(const Duration(milliseconds: 4200));
+    while (mounted && DateTime.now().isBefore(deadline)) {
+      if (c == null || !_introReady) {
+        // no video: still logo for a short moment
+        if (DateTime.now().isAfter(deadline.subtract(const Duration(milliseconds: 2400)))) return;
+      } else {
+        final v = c.value;
+        if (v.hasError || (v.duration > Duration.zero && v.position >= v.duration - const Duration(milliseconds: 120))) return;
+      }
+      await Future.delayed(const Duration(milliseconds: 100));
+    }
   }
 
   Future<void> _start() async {
     try {
-      await Future.wait([Content.load(), Progress.load(), Future.delayed(const Duration(milliseconds: 1800))]);
+      await Future.wait([Content.load(), Progress.load(), _waitIntroEnd()]);
       await Premium.init().timeout(const Duration(seconds: 6), onTimeout: () {});
       Ads.init();
-      if (!mounted) return;
+      if (!mounted || _gone) return;
+      _gone = true;
       Navigator.of(context).pushReplacement(PageRouteBuilder(
         pageBuilder: (_, __, ___) => Progress.onboarded ? const MainShell() : const OnboardingScreen(),
         transitionsBuilder: (_, a, __, child) => FadeTransition(opacity: a, child: child),
         transitionDuration: const Duration(milliseconds: 500),
       ));
     } catch (e) {
-      setState(() => error = e.toString());
+      if (mounted) setState(() => error = e.toString());
     }
   }
 
   @override
+  void dispose() {
+    _intro?.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final c = _intro;
     return Scaffold(
-      body: Container(
-        decoration: const BoxDecoration(
-          gradient: RadialGradient(colors: [Color(0xFF1A4FD8), Color(0x0002061A)], radius: 0.8),
-        ),
-        child: Center(
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Text('NSS',
-                style: TextStyle(
-                  fontSize: 56,
-                  fontWeight: FontWeight.w900,
-                  letterSpacing: 3,
-                  color: Colors.white,
-                  shadows: [Shadow(color: kPurple.withValues(alpha: 0.9), blurRadius: 24), const Shadow(color: kBlue, blurRadius: 6)],
-                )),
-            const SizedBox(height: 6),
-            const Text('Nile Safe Studio', style: TextStyle(fontSize: 17, color: Color(0xFFC3C9F0), letterSpacing: 1)),
-            if (error != null)
-              Padding(padding: const EdgeInsets.all(24), child: Text(error!, style: const TextStyle(color: kBad))),
-          ]),
-        ),
-      ),
+      backgroundColor: Colors.black,
+      body: Stack(fit: StackFit.expand, children: [
+        if (_introReady && c != null)
+          FittedBox(
+            fit: BoxFit.cover,
+            child: SizedBox(width: c.value.size.width, height: c.value.size.height, child: VideoPlayer(c)),
+          )
+        else
+          Center(child: Image.asset('assets/images/nss_logo.webp', width: 320, fit: BoxFit.contain)),
+        if (error != null)
+          Align(
+            alignment: Alignment.bottomCenter,
+            child: Padding(padding: const EdgeInsets.all(24), child: Text(error!, style: const TextStyle(color: kBad))),
+          ),
+      ]),
     );
   }
 }
