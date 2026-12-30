@@ -1,0 +1,1262 @@
+[
+ {
+  "group": "العيلة ٢",
+  "en": "grandfather",
+  "ar": "جدّ",
+  "desc": "a smiling grandfather with grey hair and a walking stick"
+ },
+ {
+  "group": "العيلة ٢",
+  "en": "grandmother",
+  "ar": "جدّة",
+  "desc": "a kind grandmother in a hijab holding a cup of tea"
+ },
+ {
+  "group": "العيلة ٢",
+  "en": "uncle",
+  "ar": "عمّ / خال",
+  "desc": "a friendly man in his forties giving a small boy a toy"
+ },
+ {
+  "group": "العيلة ٢",
+  "en": "aunt",
+  "ar": "عمّة / خالة",
+  "desc": "a woman in a hijab hugging a little girl"
+ },
+ {
+  "group": "العيلة ٢",
+  "en": "cousin",
+  "ar": "ابن العم / ابن الخال",
+  "desc": "two kids of the same age playing a board game together"
+ },
+ {
+  "group": "العيلة ٢",
+  "en": "son",
+  "ar": "ابن",
+  "desc": "a father holding the hand of his young son"
+ },
+ {
+  "group": "العيلة ٢",
+  "en": "daughter",
+  "ar": "بنت",
+  "desc": "a mother holding the hand of her young daughter"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "tooth",
+  "ar": "سِنّة",
+  "desc": "one big shiny white cartoon tooth"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "neck",
+  "ar": "رقبة",
+  "desc": "a boy wearing a scarf pointing to his neck"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "back",
+  "ar": "ضهر",
+  "desc": "a man holding his lower back from behind"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "stomach",
+  "ar": "بطن / معدة",
+  "desc": "a boy rubbing his stomach after eating"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "leg",
+  "ar": "رِجل",
+  "desc": "a cartoon leg kicking a ball"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "finger",
+  "ar": "صباع",
+  "desc": "one hand pointing with the index finger"
+ },
+ {
+  "group": "جسم الإنسان ٢",
+  "en": "knee",
+  "ar": "ركبة",
+  "desc": "a girl with a small bandage on her knee"
+ },
+ {
+  "group": "الصحة",
+  "en": "sick",
+  "ar": "عيّان",
+  "desc": "a boy lying in bed with a thermometer in his mouth"
+ },
+ {
+  "group": "الصحة",
+  "en": "medicine",
+  "ar": "دوا",
+  "desc": "a medicine bottle with a spoon and two pills"
+ },
+ {
+  "group": "الصحة",
+  "en": "fever",
+  "ar": "سخونية",
+  "desc": "a girl with red cheeks and a wet towel on her forehead"
+ },
+ {
+  "group": "الصحة",
+  "en": "headache",
+  "ar": "صداع",
+  "desc": "a man holding his head with both hands in pain"
+ },
+ {
+  "group": "الصحة",
+  "en": "dentist",
+  "ar": "دكتور سنان",
+  "desc": "a dentist with a mask checking a child's teeth"
+ },
+ {
+  "group": "الصحة",
+  "en": "pharmacy",
+  "ar": "صيدلية",
+  "desc": "a small pharmacy shop with a green cross sign and no text"
+ },
+ {
+  "group": "الصحة",
+  "en": "ambulance",
+  "ar": "إسعاف",
+  "desc": "a white ambulance with red stripes and lights"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "sofa",
+  "ar": "كنبة",
+  "desc": "a comfy blue sofa with cushions"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "mirror",
+  "ar": "مراية",
+  "desc": "an oval mirror on a wall"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "stairs",
+  "ar": "سلّم",
+  "desc": "indoor wooden stairs going up"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "garden",
+  "ar": "جنينة",
+  "desc": "a small green garden with flowers and a path"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "roof",
+  "ar": "سطح",
+  "desc": "a house roof with red tiles seen from outside"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "wall",
+  "ar": "حيطة",
+  "desc": "a plain brick wall"
+ },
+ {
+  "group": "البيت ٢",
+  "en": "floor",
+  "ar": "أرضية",
+  "desc": "a shiny wooden floor with a rug"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "fridge",
+  "ar": "تلاجة",
+  "desc": "a white fridge with its door open showing food"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "oven",
+  "ar": "فرن",
+  "desc": "a kitchen oven with a tray of cookies inside"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "sink",
+  "ar": "حوض",
+  "desc": "a kitchen sink with running water"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "towel",
+  "ar": "فوطة",
+  "desc": "a folded blue towel"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "soap",
+  "ar": "صابونة",
+  "desc": "a bar of soap with bubbles"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "blanket",
+  "ar": "بطانية",
+  "desc": "a soft folded checkered blanket"
+ },
+ {
+  "group": "حاجات البيت",
+  "en": "pillow",
+  "ar": "مخدة",
+  "desc": "a fluffy white pillow"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "jacket",
+  "ar": "جاكيت",
+  "desc": "a zipped blue jacket"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "scarf",
+  "ar": "كوفية / شال",
+  "desc": "a red knitted scarf"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "gloves",
+  "ar": "جوانتي",
+  "desc": "a pair of warm woolen gloves"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "socks",
+  "ar": "شُرَب",
+  "desc": "a pair of striped socks"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "boots",
+  "ar": "بوت",
+  "desc": "a pair of brown boots"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "belt",
+  "ar": "حزام",
+  "desc": "a brown leather belt with a buckle"
+ },
+ {
+  "group": "الملابس ٢",
+  "en": "glasses",
+  "ar": "نضارة",
+  "desc": "a pair of eyeglasses with black frames"
+ },
+ {
+  "group": "الوجبات",
+  "en": "breakfast",
+  "ar": "فطار",
+  "desc": "a breakfast plate with eggs, bread and a glass of juice in the morning"
+ },
+ {
+  "group": "الوجبات",
+  "en": "lunch",
+  "ar": "غدا",
+  "desc": "a lunch plate of rice, chicken and salad at midday"
+ },
+ {
+  "group": "الوجبات",
+  "en": "dinner",
+  "ar": "عشا",
+  "desc": "a family dinner table at night with a warm lamp"
+ },
+ {
+  "group": "الوجبات",
+  "en": "soup",
+  "ar": "شوربة",
+  "desc": "a steaming bowl of soup with a spoon"
+ },
+ {
+  "group": "الوجبات",
+  "en": "salad",
+  "ar": "سلطة",
+  "desc": "a bowl of fresh green salad"
+ },
+ {
+  "group": "الوجبات",
+  "en": "sandwich",
+  "ar": "ساندوتش",
+  "desc": "a sandwich with cheese and lettuce"
+ },
+ {
+  "group": "الوجبات",
+  "en": "cake",
+  "ar": "كيكة",
+  "desc": "a round chocolate cake"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "butter",
+  "ar": "زبدة",
+  "desc": "a block of butter on a small plate"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "honey",
+  "ar": "عسل",
+  "desc": "a jar of honey with a wooden dipper and no label"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "oil",
+  "ar": "زيت",
+  "desc": "a bottle of golden cooking oil with no label"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "pepper",
+  "ar": "فلفل",
+  "desc": "a red bell pepper"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "pasta",
+  "ar": "مكرونة",
+  "desc": "a plate of pasta with tomato sauce"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "pizza",
+  "ar": "بيتزا",
+  "desc": "a round pizza with one slice pulled out"
+ },
+ {
+  "group": "الأكل ٣",
+  "en": "ice cream",
+  "ar": "آيس كريم",
+  "desc": "an ice cream cone with two scoops"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "strawberry",
+  "ar": "فراولة",
+  "desc": "a big red strawberry"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "watermelon",
+  "ar": "بطيخ",
+  "desc": "a slice of red watermelon"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "peach",
+  "ar": "خوخ",
+  "desc": "a ripe peach with a leaf"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "pear",
+  "ar": "كمترى",
+  "desc": "a green pear"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "cucumber",
+  "ar": "خيار",
+  "desc": "a fresh green cucumber"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "garlic",
+  "ar": "توم",
+  "desc": "a bulb of garlic"
+ },
+ {
+  "group": "فواكه وخضار ٢",
+  "en": "lettuce",
+  "ar": "خس",
+  "desc": "a head of green lettuce"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "lion",
+  "ar": "أسد",
+  "desc": "a friendly lion with a big mane"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "elephant",
+  "ar": "فيل",
+  "desc": "a grey elephant with big ears"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "monkey",
+  "ar": "قرد",
+  "desc": "a cheeky monkey holding a banana"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "camel",
+  "ar": "جمل",
+  "desc": "a camel standing in the desert"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "sheep",
+  "ar": "خروف",
+  "desc": "a fluffy white sheep"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "goat",
+  "ar": "معزة",
+  "desc": "a small brown goat"
+ },
+ {
+  "group": "الحيوانات ٢",
+  "en": "rabbit",
+  "ar": "أرنب",
+  "desc": "a white rabbit with long ears"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "duck",
+  "ar": "بطة",
+  "desc": "a yellow duck on water"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "bee",
+  "ar": "نحلة",
+  "desc": "a cute bee flying"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "butterfly",
+  "ar": "فراشة",
+  "desc": "a colorful butterfly"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "snake",
+  "ar": "تعبان",
+  "desc": "a friendly green snake coiled up"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "frog",
+  "ar": "ضفدعة",
+  "desc": "a green frog on a leaf"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "turtle",
+  "ar": "سلحفة",
+  "desc": "a turtle with a brown shell"
+ },
+ {
+  "group": "الحيوانات ٣",
+  "en": "ant",
+  "ar": "نملة",
+  "desc": "a small ant carrying a crumb"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "sea",
+  "ar": "بحر",
+  "desc": "a wide blue sea with small waves"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "river",
+  "ar": "نهر",
+  "desc": "a river flowing between green banks"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "mountain",
+  "ar": "جبل",
+  "desc": "a tall mountain with a snowy top"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "desert",
+  "ar": "صحرا",
+  "desc": "golden sand dunes in the desert"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "forest",
+  "ar": "غابة",
+  "desc": "a green forest with many trees"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "tree",
+  "ar": "شجرة",
+  "desc": "one big green tree"
+ },
+ {
+  "group": "الطبيعة",
+  "en": "flower",
+  "ar": "وردة",
+  "desc": "one pink flower in bloom"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "beach",
+  "ar": "شط",
+  "desc": "a sandy beach with an umbrella"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "island",
+  "ar": "جزيرة",
+  "desc": "a small island with palm trees in the sea"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "lake",
+  "ar": "بحيرة",
+  "desc": "a calm lake surrounded by trees"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "moon",
+  "ar": "قمر",
+  "desc": "a bright crescent moon in a night sky"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "star",
+  "ar": "نجمة",
+  "desc": "one shining yellow star"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "sand",
+  "ar": "رملة",
+  "desc": "a small pile of sand with a toy shovel"
+ },
+ {
+  "group": "الطبيعة ٢",
+  "en": "stone",
+  "ar": "حجر",
+  "desc": "a smooth grey stone"
+ },
+ {
+  "group": "الفصول",
+  "en": "summer",
+  "ar": "صيف",
+  "desc": "a sunny summer day at the beach"
+ },
+ {
+  "group": "الفصول",
+  "en": "winter",
+  "ar": "شتا",
+  "desc": "a snowy winter scene with a snowman"
+ },
+ {
+  "group": "الفصول",
+  "en": "spring",
+  "ar": "ربيع",
+  "desc": "a spring garden full of flowers"
+ },
+ {
+  "group": "الفصول",
+  "en": "autumn",
+  "ar": "خريف",
+  "desc": "a tree with orange falling leaves"
+ },
+ {
+  "group": "الفصول",
+  "en": "storm",
+  "ar": "عاصفة",
+  "desc": "dark clouds with lightning and rain"
+ },
+ {
+  "group": "الفصول",
+  "en": "warm",
+  "ar": "دافي",
+  "desc": "a girl smiling next to a warm fireplace"
+ },
+ {
+  "group": "الفصول",
+  "en": "cool",
+  "ar": "لطيف / بارد شوية",
+  "desc": "a boy enjoying a cool breeze under a tree"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "library",
+  "ar": "مكتبة",
+  "desc": "a library with tall bookshelves"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "museum",
+  "ar": "متحف",
+  "desc": "a museum hall with an old statue and paintings"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "airport",
+  "ar": "مطار",
+  "desc": "an airport with a plane outside the window"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "station",
+  "ar": "محطة",
+  "desc": "a train station platform with a train"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "hotel",
+  "ar": "فندق",
+  "desc": "a tall hotel building with a big entrance"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "restaurant",
+  "ar": "مطعم",
+  "desc": "a restaurant with tables and a waiter"
+ },
+ {
+  "group": "أماكن ٢",
+  "en": "post office",
+  "ar": "مكتب البريد",
+  "desc": "a post office counter with letters and parcels"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "bridge",
+  "ar": "كوبري",
+  "desc": "a bridge over a river"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "building",
+  "ar": "مبنى",
+  "desc": "a tall modern building"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "office",
+  "ar": "مكتب",
+  "desc": "an office desk with a computer"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "factory",
+  "ar": "مصنع",
+  "desc": "a factory with chimneys"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "zoo",
+  "ar": "جنينة حيوانات",
+  "desc": "a zoo with a giraffe behind a fence"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "stadium",
+  "ar": "استاد",
+  "desc": "a football stadium seen from above"
+ },
+ {
+  "group": "أماكن ٣",
+  "en": "cinema",
+  "ar": "سينما",
+  "desc": "a cinema hall with red seats and a big screen"
+ },
+ {
+  "group": "السفر",
+  "en": "ship",
+  "ar": "سفينة",
+  "desc": "a big ship on the sea"
+ },
+ {
+  "group": "السفر",
+  "en": "boat",
+  "ar": "مركب",
+  "desc": "a small wooden boat"
+ },
+ {
+  "group": "السفر",
+  "en": "motorcycle",
+  "ar": "موتوسيكل",
+  "desc": "a red motorcycle"
+ },
+ {
+  "group": "السفر",
+  "en": "ticket",
+  "ar": "تذكرة",
+  "desc": "a travel ticket with no readable writing"
+ },
+ {
+  "group": "السفر",
+  "en": "passport",
+  "ar": "باسبور",
+  "desc": "a closed passport with a plain cover and no writing"
+ },
+ {
+  "group": "السفر",
+  "en": "map",
+  "ar": "خريطة",
+  "desc": "an unfolded map with a red pin"
+ },
+ {
+  "group": "السفر",
+  "en": "suitcase",
+  "ar": "شنطة سفر",
+  "desc": "a rolling suitcase"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "pilot",
+  "ar": "طيّار",
+  "desc": "a pilot in uniform next to a plane"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "chef",
+  "ar": "شيف",
+  "desc": "a chef in a white hat holding a pan"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "waiter",
+  "ar": "جرسون",
+  "desc": "a waiter carrying a tray with drinks"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "firefighter",
+  "ar": "مطافي",
+  "desc": "a firefighter holding a hose"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "lawyer",
+  "ar": "محامي",
+  "desc": "a lawyer in a suit holding papers"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "mechanic",
+  "ar": "ميكانيكي",
+  "desc": "a mechanic fixing a car with a wrench"
+ },
+ {
+  "group": "المهن ٢",
+  "en": "artist",
+  "ar": "رسّام / فنان",
+  "desc": "an artist painting on a canvas"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "classroom",
+  "ar": "فصل",
+  "desc": "a classroom with desks and a board"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "homework",
+  "ar": "واجب",
+  "desc": "a student doing homework at a desk at home"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "exam",
+  "ar": "امتحان",
+  "desc": "a student writing an exam paper with no readable text"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "lesson",
+  "ar": "درس",
+  "desc": "a teacher explaining a lesson to students"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "pencil",
+  "ar": "قلم رصاص",
+  "desc": "a yellow pencil"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "notebook",
+  "ar": "كشكول",
+  "desc": "an open notebook with blank lines"
+ },
+ {
+  "group": "المدرسة ٢",
+  "en": "dictionary",
+  "ar": "قاموس",
+  "desc": "a thick closed book with a plain cover and no writing"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "math",
+  "ar": "رياضيات",
+  "desc": "a blackboard with plus and minus shapes drawn as symbols only"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "science",
+  "ar": "علوم",
+  "desc": "a science lab with test tubes and a microscope"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "history",
+  "ar": "تاريخ",
+  "desc": "ancient pyramids and an old scroll"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "internet",
+  "ar": "إنترنت",
+  "desc": "a laptop with a glowing globe above it"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "email",
+  "ar": "إيميل",
+  "desc": "an envelope icon flying out of a phone"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "camera",
+  "ar": "كاميرا",
+  "desc": "a black photo camera"
+ },
+ {
+  "group": "المواد والتكنولوجيا",
+  "en": "television",
+  "ar": "تلفزيون",
+  "desc": "a flat television on a stand"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "football",
+  "ar": "كورة قدم",
+  "desc": "a boy kicking a football"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "basketball",
+  "ar": "كورة سلة",
+  "desc": "a girl throwing a basketball into a hoop"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "swimming",
+  "ar": "سباحة",
+  "desc": "a child swimming in a pool"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "tennis",
+  "ar": "تنس",
+  "desc": "a tennis racket and a ball"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "music",
+  "ar": "موسيقى",
+  "desc": "music notes floating out of headphones"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "game",
+  "ar": "لعبة",
+  "desc": "a board game with dice and pieces"
+ },
+ {
+  "group": "الرياضة والهوايات",
+  "en": "picture",
+  "ar": "صورة",
+  "desc": "a framed picture of a landscape on a wall"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "wake up",
+  "ar": "يصحى",
+  "desc": "a boy waking up and stretching in bed with an alarm clock"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "get dressed",
+  "ar": "يلبس",
+  "desc": "a girl putting on her jacket"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "brush",
+  "ar": "يغسل سنانه بالفرشة",
+  "desc": "a boy brushing his teeth"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "shower",
+  "ar": "ياخد دُش",
+  "desc": "a shower head with water running"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "sweep",
+  "ar": "يكنس",
+  "desc": "a woman sweeping the floor with a broom"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "bake",
+  "ar": "يخبز",
+  "desc": "a mother and child baking bread"
+ },
+ {
+  "group": "الروتين اليومي",
+  "en": "wait",
+  "ar": "يستنى",
+  "desc": "a man waiting at a bus stop looking at his watch"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "travel",
+  "ar": "يسافر",
+  "desc": "a family walking with suitcases to a plane"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "visit",
+  "ar": "يزور",
+  "desc": "a boy visiting his grandmother at her door"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "arrive",
+  "ar": "يوصل",
+  "desc": "a train arriving at a station"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "leave",
+  "ar": "يمشي / يغادر",
+  "desc": "a man leaving the house through the door"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "meet",
+  "ar": "يقابل",
+  "desc": "two friends meeting and shaking hands"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "call",
+  "ar": "يتصل",
+  "desc": "a woman talking on a mobile phone"
+ },
+ {
+  "group": "أفعال السفر",
+  "en": "send",
+  "ar": "يبعت",
+  "desc": "a hand putting a letter into a mailbox"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "learn",
+  "ar": "يتعلم",
+  "desc": "a girl learning from a tablet"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "teach",
+  "ar": "يعلّم",
+  "desc": "a teacher teaching at a whiteboard"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "study",
+  "ar": "يذاكر",
+  "desc": "a student studying with books at a desk"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "remember",
+  "ar": "يفتكر",
+  "desc": "a boy with a thought bubble showing a memory"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "forget",
+  "ar": "ينسى",
+  "desc": "a confused boy scratching his head"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "understand",
+  "ar": "يفهم",
+  "desc": "a girl with a light bulb above her head"
+ },
+ {
+  "group": "أفعال التعلم",
+  "en": "answer",
+  "ar": "يجاوب",
+  "desc": "a student raising his hand to answer"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "sing",
+  "ar": "يغنّي",
+  "desc": "a girl singing with a microphone"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "dance",
+  "ar": "يرقص",
+  "desc": "two children dancing happily"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "draw",
+  "ar": "يرسم",
+  "desc": "a boy drawing with crayons"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "swim",
+  "ar": "يعوم",
+  "desc": "a boy swimming in the sea"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "climb",
+  "ar": "يتسلق",
+  "desc": "a boy climbing a tree"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "jump",
+  "ar": "ينط",
+  "desc": "a girl jumping high"
+ },
+ {
+  "group": "أفعال الحركة",
+  "en": "carry",
+  "ar": "يشيل",
+  "desc": "a man carrying a big box"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "break",
+  "ar": "يكسر",
+  "desc": "a glass breaking on the floor"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "fix",
+  "ar": "يصلّح",
+  "desc": "a man fixing a bicycle"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "find",
+  "ar": "يلاقي",
+  "desc": "a boy finding a key under a sofa"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "lose",
+  "ar": "يتوه منه",
+  "desc": "a sad girl looking for something she lost"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "pay",
+  "ar": "يدفع",
+  "desc": "a hand paying money at a shop counter"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "cost",
+  "ar": "يتكلف",
+  "desc": "a price tag with only a coin symbol"
+ },
+ {
+  "group": "أفعال كل يوم",
+  "en": "choose",
+  "ar": "يختار",
+  "desc": "a girl choosing between two dresses"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "heavy",
+  "ar": "تقيل",
+  "desc": "a boy struggling to lift a heavy box"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "light",
+  "ar": "خفيف",
+  "desc": "a boy easily holding a balloon"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "cheap",
+  "ar": "رخيص",
+  "desc": "a small cheap toy with one coin"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "expensive",
+  "ar": "غالي",
+  "desc": "a shiny diamond ring"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "full",
+  "ar": "مليان",
+  "desc": "a full glass of juice"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "empty",
+  "ar": "فاضي",
+  "desc": "an empty glass"
+ },
+ {
+  "group": "صفات ٤",
+  "en": "quiet",
+  "ar": "هادي",
+  "desc": "a quiet library with a girl reading"
+ },
+ {
+  "group": "المشاعر",
+  "en": "angry",
+  "ar": "متعصب",
+  "desc": "an angry boy with crossed arms and a red face"
+ },
+ {
+  "group": "المشاعر",
+  "en": "afraid",
+  "ar": "خايف",
+  "desc": "a scared girl hiding behind a pillow"
+ },
+ {
+  "group": "المشاعر",
+  "en": "hungry",
+  "ar": "جعان",
+  "desc": "a hungry boy looking at food"
+ },
+ {
+  "group": "المشاعر",
+  "en": "thirsty",
+  "ar": "عطشان",
+  "desc": "a thirsty girl drinking water"
+ },
+ {
+  "group": "المشاعر",
+  "en": "busy",
+  "ar": "مشغول",
+  "desc": "a busy woman working on a laptop with many papers"
+ },
+ {
+  "group": "المشاعر",
+  "en": "bored",
+  "ar": "زهقان",
+  "desc": "a bored boy resting his chin on his hand"
+ },
+ {
+  "group": "المشاعر",
+  "en": "excited",
+  "ar": "متحمس",
+  "desc": "an excited girl jumping with joy"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "strong",
+  "ar": "قوي",
+  "desc": "a strong man lifting weights"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "weak",
+  "ar": "ضعيف",
+  "desc": "a tired thin man sitting on a bench"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "rich",
+  "ar": "غني",
+  "desc": "a rich man next to a big house and a car"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "poor",
+  "ar": "فقير",
+  "desc": "a poor man in old clothes"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "young",
+  "ar": "صغير في السن",
+  "desc": "a young boy"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "tall",
+  "ar": "طويل",
+  "desc": "a tall man next to a short boy"
+ },
+ {
+  "group": "صفات ٥",
+  "en": "dangerous",
+  "ar": "خطر",
+  "desc": "a warning sign shape with a lightning bolt and no text"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "yesterday",
+  "ar": "امبارح",
+  "desc": "a calendar page with the previous day circled, no numbers"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "weekend",
+  "ar": "الويك إند",
+  "desc": "a family relaxing in a park on a day off"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "birthday",
+  "ar": "عيد ميلاد",
+  "desc": "a birthday cake with candles"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "holiday",
+  "ar": "أجازة",
+  "desc": "a family on holiday at the beach"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "party",
+  "ar": "حفلة",
+  "desc": "a party with balloons and decorations"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "gift",
+  "ar": "هدية",
+  "desc": "a wrapped gift box with a ribbon"
+ },
+ {
+  "group": "الوقت والمناسبات",
+  "en": "clock",
+  "ar": "ساعة حيطة",
+  "desc": "a round wall clock"
+ }
+]
