@@ -62,7 +62,7 @@ GROUPS = [
   ("oil","زيت","a bottle of golden cooking oil with no label"),
   ("pepper","فلفل","a red bell pepper"),
   ("pasta","مكرونة","a plate of pasta with tomato sauce"),
-  ("pizza","بيتزا","a round pizza with one slice pulled out"),
+  ("pizza","بيتزا","a round vegetable pizza with cheese, green peppers and olives, one slice pulled out, no meat"),
   ("ice cream","آيس كريم","an ice cream cone with two scoops")]),
  ("فواكه وخضار ٢", [
   ("strawberry","فراولة","a big red strawberry"),
