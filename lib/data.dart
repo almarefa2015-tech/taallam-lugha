@@ -7,23 +7,30 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class Word {
   final String en, ar, ipa, ex, file;
-  Word({required this.en, required this.ar, required this.ipa, required this.ex, required this.file});
-  factory Word.fromJson(Map<String, dynamic> j) => Word(
+  final String level; // a1 | a2
+  Word({required this.en, required this.ar, required this.ipa, required this.ex, required this.file, this.level = 'a1'});
+  factory Word.fromJson(Map<String, dynamic> j, String level) => Word(
         en: j['en'] as String,
         ar: j['ar'] as String,
         ipa: (j['ipa'] ?? '') as String,
         ex: (j['ex'] ?? '') as String,
         file: j['file'] as String,
+        level: level,
       );
-  String get card => 'assets/cards/a1/$file.webp';
-  String get video => 'assets/videos/a1/$file.mp4';
+  String get card => 'assets/cards/$level/$file.webp';
+  String get video => 'assets/videos/$level/$file.mp4';
+  /// Teacher videos exist for A1 so far; A2 videos come later.
+  bool get hasVideo => level == 'a1';
 }
 
 class Lesson {
   final int index;
   final String title;
   final List<Word> words;
-  Lesson(this.index, this.title, this.words);
+  final String level; // A1 | A2
+  Lesson(this.index, this.title, this.words, {this.level = 'A1'});
+  /// Saved-progress key (A1 keeps its old keys).
+  String get key => level == 'A1' ? '$index' : '$level:$index';
 }
 
 class Exercise {
@@ -96,30 +103,43 @@ class PlacementQ {
 // ---------------------------------------------------------------- content
 
 class Content {
-  static List<Word> words = [];
-  static List<Lesson> lessons = [];
-  static List<GrammarLesson> grammar = [];
+  static const levels = ['A1', 'A2'];
+  static const levelNames = {'A1': 'المستوى الأول', 'A2': 'المستوى التاني'};
+  static String level = 'A1';
+  static final Map<String, List<Word>> _words = {};
+  static final Map<String, List<Lesson>> _lessons = {};
+  static final Map<String, List<GrammarLesson>> _grammar = {};
   static List<PlacementQ> placement = [];
-  static final Map<String, Word> _byEn = {};
 
-  static Future<void> load() async {
-    final w = jsonDecode(await rootBundle.loadString('assets/content/a1_words.json')) as Map<String, dynamic>;
-    words = (w['words'] as List).map((e) => Word.fromJson(e as Map<String, dynamic>)).toList();
-    _byEn.clear();
-    for (final x in words) {
-      _byEn[x.en] = x;
-    }
+  static List<Word> get words => _words[level] ?? const [];
+  static List<Lesson> get lessons => _lessons[level] ?? const [];
+  static List<GrammarLesson> get grammar => _grammar[level] ?? const [];
+  static String get levelName => levelNames[level] ?? level;
+
+  static Future<void> _loadLevel(String lv) async {
+    final code = lv.toLowerCase();
+    final w = jsonDecode(await rootBundle.loadString('assets/content/${code}_words.json')) as Map<String, dynamic>;
+    final ws = (w['words'] as List).map((e) => Word.fromJson(e as Map<String, dynamic>, code)).toList();
+    final byEn = {for (final x in ws) x.en: x};
     final ls = w['lessons'] as List;
-    lessons = [
+    _words[lv] = ws;
+    _lessons[lv] = [
       for (var i = 0; i < ls.length; i++)
         Lesson(
           i,
           (ls[i] as Map<String, dynamic>)['title'] as String,
-          ((ls[i] as Map<String, dynamic>)['words'] as List).map((e) => _byEn[e.toString()]!).toList(),
+          ((ls[i] as Map<String, dynamic>)['words'] as List).map((e) => byEn[e.toString()]!).toList(),
+          level: lv,
         )
     ];
-    final g = jsonDecode(await rootBundle.loadString('assets/content/grammar_a1.json')) as Map<String, dynamic>;
-    grammar = (g['lessons'] as List).map((e) => GrammarLesson.fromJson(e as Map<String, dynamic>)).toList();
+    final g = jsonDecode(await rootBundle.loadString('assets/content/grammar_$code.json')) as Map<String, dynamic>;
+    _grammar[lv] = (g['lessons'] as List).map((e) => GrammarLesson.fromJson(e as Map<String, dynamic>)).toList();
+  }
+
+  static Future<void> load() async {
+    for (final lv in levels) {
+      await _loadLevel(lv);
+    }
     final p = jsonDecode(await rootBundle.loadString('assets/content/placement.json')) as Map<String, dynamic>;
     placement = (p['questions'] as List).map((e) => PlacementQ.fromJson(e as Map<String, dynamic>)).toList();
   }
@@ -132,7 +152,8 @@ class Progress {
   static Map<String, int> scores = {}; // best pronunciation score per word
   static Map<String, int> lessonQuiz = {}; // best quiz % per lesson index
   static Set<String> grammarDone = {};
-  static int levelTestBest = 0;
+  static Map<String, int> levelTests = {}; // best level-test % per level
+  static int get levelTestBest => levelTests[Content.level] ?? 0;
   static String placementLevel = '';
   static bool rated = false;
   static int xp = 0;
@@ -157,7 +178,9 @@ class Progress {
     scores = _decodeMap(_p.getString('scores'));
     lessonQuiz = _decodeMap(_p.getString('lessonQuiz'));
     grammarDone = (_p.getStringList('grammarDone') ?? []).toSet();
-    levelTestBest = _p.getInt('levelTestBest') ?? 0;
+    levelTests = {'A1': _p.getInt('levelTestBest') ?? 0, 'A2': _p.getInt('levelTestBest_A2') ?? 0};
+    final lv = _p.getString('level') ?? '';
+    Content.level = Content.levels.contains(lv) ? lv : 'A1';
     placementLevel = _p.getString('placementLevel') ?? '';
     rated = _p.getBool('rated') ?? false;
     xp = _p.getInt('xp') ?? 0;
@@ -219,8 +242,8 @@ class Progress {
     await _p.setInt('xp', xp);
   }
 
-  static Future<void> saveLessonQuiz(int lesson, int percent) async {
-    final k = '$lesson';
+  static Future<void> saveLessonQuiz(Lesson lesson, int percent) async {
+    final k = lesson.key;
     if (percent > (lessonQuiz[k] ?? -1)) lessonQuiz[k] = percent;
     xp += 5;
     await _p.setString('lessonQuiz', jsonEncode(lessonQuiz));
@@ -234,8 +257,15 @@ class Progress {
   }
 
   static Future<void> saveLevelTest(int percent) async {
-    if (percent > levelTestBest) levelTestBest = percent;
-    await _p.setInt('levelTestBest', levelTestBest);
+    final lv = Content.level;
+    if (percent > (levelTests[lv] ?? 0)) levelTests[lv] = percent;
+    await _p.setInt(lv == 'A1' ? 'levelTestBest' : 'levelTestBest_$lv', levelTests[lv]!);
+  }
+
+  static Future<void> setLevel(String lv) async {
+    if (!Content.levels.contains(lv)) return;
+    Content.level = lv;
+    await _p.setString('level', lv);
   }
 
   static Future<void> savePlacement(String level) async {

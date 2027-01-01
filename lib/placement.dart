@@ -52,6 +52,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
       return;
     }
     await Progress.savePlacement(_result());
+    if (['A2', 'B1', 'B2'].contains(Progress.placementLevel)) await Progress.setLevel('A2');
     setState(() => done = true);
   }
 
@@ -212,7 +213,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
       const SizedBox(height: 14),
       Text(
         above
-            ? 'مستواك أعلى من A1 👏 المستويات الجاية نازلة قريب. لحد ما تنزل، راجع نطق كلمات A1 وحل تمارين الجرامر.'
+            ? 'مستواك أعلى من A1 👏 فتحنا لك المستوى التاني A2: كلمات جديدة وجرامر الماضي والمستقبل والمقارنة.'
             : 'ابدأ من المستوى الأول A1: دروس النطق والجرامر هيبنوا لك أساس قوي.',
         textAlign: TextAlign.center,
         style: const TextStyle(fontSize: 16, height: 1.6),

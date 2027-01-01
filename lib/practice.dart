@@ -32,7 +32,7 @@ class _LessonsScreenState extends State<LessonsScreen> {
         itemBuilder: (_, i) {
           final l = Content.lessons[i];
           final m = Progress.lessonMastered(l);
-          final quiz = Progress.lessonQuiz['$i'];
+          final quiz = Progress.lessonQuiz[l.key];
           final isNext = i == Progress.nextLesson;
           final done = m == l.words.length;
           return Panel(
@@ -74,7 +74,7 @@ class _LessonsScreenState extends State<LessonsScreen> {
         },
       );
     if (widget.embedded) return body;
-    return Scaffold(bottomNavigationBar: const AdBanner(), appBar: appBar('دروس A1'), body: body);
+    return Scaffold(bottomNavigationBar: const AdBanner(), appBar: appBar('دروس ${Content.level}'), body: body);
   }
 }
 
@@ -186,7 +186,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
     _vc = null;
     _videoOk = false;
     await old?.dispose();
-    if (_locked) {
+    if (_locked || !w.hasVideo) {
       if (mounted) setState(() {});
       return;
     }
@@ -200,6 +200,29 @@ class _PracticeScreenState extends State<PracticeScreen> {
       if (mounted) setState(() => _videoOk = false);
     }
   }
+
+  /// Shown where the teacher video will go for words that don't have one yet.
+  Widget _comingSoon() => Stack(fit: StackFit.expand, children: [
+        Opacity(opacity: 0.35, child: Image.asset('assets/images/teacher_locked.webp', fit: BoxFit.cover)),
+        const DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [Color(0x33000000), Color(0xEE02061A)],
+            ),
+          ),
+        ),
+        const Center(child: Icon(Icons.volume_up_rounded, color: Colors.white, size: 42)),
+        const Positioned(
+          left: 6,
+          right: 6,
+          bottom: 10,
+          child: Text('فيديو المعلّمة قريبًا\nاضغط تسمع النطق',
+              textAlign: TextAlign.center,
+              style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12.5, height: 1.4)),
+        ),
+      ]);
 
   @override
   void dispose() {
@@ -321,14 +344,16 @@ class _PracticeScreenState extends State<PracticeScreen> {
           Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
             Expanded(
               child: GestureDetector(
-                onTap: _locked ? _openPremium : () => _play(),
+                onTap: (_locked && w.hasVideo) ? _openPremium : () => _play(),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(20),
                   child: AspectRatio(
                     aspectRatio: (_videoOk && c != null && c.value.aspectRatio > 0) ? c.value.aspectRatio : 9 / 16,
                     child: Container(
                       color: const Color(0xFF061033),
-                      child: _locked
+                      child: !w.hasVideo
+                          ? _comingSoon()
+                          : _locked
                           ? Stack(fit: StackFit.expand, children: [
                               Image.asset('assets/images/teacher_locked.webp', fit: BoxFit.cover),
                               const DecoratedBox(

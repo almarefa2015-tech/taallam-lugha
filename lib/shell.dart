@@ -29,6 +29,10 @@ class _MainShellState extends State<MainShell> {
 
   void openTab(int t) => setState(() => tab = t);
 
+  void refresh() {
+    if (mounted) setState(() {});
+  }
+
   @override
   Widget build(BuildContext context) {
     final pages = [
@@ -247,12 +251,35 @@ class _LearnTab extends StatefulWidget {
 class _LearnTabState extends State<_LearnTab> {
   int part = 0;
 
+  Widget _levelPicker() => Container(
+        padding: const EdgeInsets.all(3),
+        decoration: BoxDecoration(color: kCard, borderRadius: BorderRadius.circular(14), border: Border.all(color: kLine)),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          for (final lv in Content.levels)
+            GestureDetector(
+              onTap: () async {
+                if (lv == Content.level) return;
+                await Progress.setLevel(lv);
+                widget.shell.refresh();
+              },
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                decoration: BoxDecoration(
+                  gradient: lv == Content.level ? kButtonGradient : null,
+                  borderRadius: BorderRadius.circular(11),
+                ),
+                child: Text(lv, style: TextStyle(fontWeight: FontWeight.w900, color: lv == Content.level ? Colors.white : kMute)),
+              ),
+            ),
+        ]),
+      );
+
   @override
   Widget build(BuildContext context) {
     return Column(children: [
       Padding(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 6),
-        child: _header('الدروس', trailing: _chip('المستوى A1')),
+        child: _header('الدروس', trailing: _levelPicker()),
       ),
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -281,9 +308,9 @@ class _LearnTabState extends State<_LearnTab> {
       ),
       const SizedBox(height: 8),
       Expanded(
-        child: IndexedStack(index: part, children: const [
-          LessonsScreen(embedded: true),
-          GrammarListScreen(embedded: true),
+        child: IndexedStack(index: part, children: [
+          LessonsScreen(key: ValueKey('lessons-${Content.level}'), embedded: true),
+          GrammarListScreen(key: ValueKey('grammar-${Content.level}'), embedded: true),
         ]),
       ),
     ]);
@@ -312,7 +339,7 @@ class _TrainTab extends StatelessWidget {
         shell.go(PracticeScreen(words: pool.take(10).toList(), title: 'تدريب سريع'));
       }),
       _section('الاختبارات'),
-      tile(Icons.emoji_events_rounded, 'اختبار المستوى الأول', Progress.levelTestBest > 0 ? 'أعلى نتيجة: ${Progress.levelTestBest}%' : 'انجح وخد شهادة A1',
+      tile(Icons.emoji_events_rounded, 'اختبار ${Content.levelName}', Progress.levelTestBest > 0 ? 'أعلى نتيجة: ${Progress.levelTestBest}%' : 'انجح وخد شهادة ${Content.level}',
           kPurple, () => shell.go(const QuizScreen.levelTest())),
       tile(Icons.explore_rounded, 'اختبار تحديد المستوى',
           Progress.placementLevel.isEmpty ? 'كمّل الحروف الناقصة والجمل' : 'نتيجتك: ${Progress.placementLevel} – تقدر تعيده', const Color(0xFFE08A3C),
@@ -361,7 +388,7 @@ class _ProfileTab extends StatelessWidget {
         const SizedBox(width: 8),
         _stat(Progress.placementLevel.isEmpty ? '—' : Progress.placementLevel, 'مستواك', '🧭'),
         const SizedBox(width: 8),
-        _stat(Progress.levelTestBest > 0 ? '${Progress.levelTestBest}%' : '—', 'اختبار A1', '🏆'),
+        _stat(Progress.levelTestBest > 0 ? '${Progress.levelTestBest}%' : '—', 'اختبار ${Content.level}', '🏆'),
       ]),
       _section('خطتي'),
       tile(Icons.flag_rounded, goalTitle(Progress.goal), '${Progress.dailyMinutes} دقيقة في اليوم – اضغط للتغيير', kBlue,

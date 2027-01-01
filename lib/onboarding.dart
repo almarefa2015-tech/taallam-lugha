@@ -63,6 +63,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       return;
     }
     await Progress.savePlan(goal: goal, level: level, minutes: minutes);
+    if (level == 'A2' || level == 'B1' || level == 'B2') await Progress.setLevel('A2');
     if (!mounted) return;
     if (widget.editing) {
       Navigator.of(context).pop();
@@ -225,7 +226,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           if (level != 'A1' && level != 'test')
             const Padding(
               padding: EdgeInsets.only(top: 4),
-              child: Text('المتاح دلوقتي المستوى الأول A1، وهو مراجعة كويسة ليك. المستويات الأعلى جاية قريب.',
+              child: Text('المتاح دلوقتي المستوى الأول A1 والمستوى التاني A2. هنبدأك من المستوى اللي يناسبك، والمستويات الأعلى جاية قريب.',
                   textAlign: TextAlign.center, style: TextStyle(color: kMute, fontSize: 13.5)),
             ),
         ]);

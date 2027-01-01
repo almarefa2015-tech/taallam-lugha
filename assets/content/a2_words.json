@@ -1,0 +1,1837 @@
+{
+ "level": "A2",
+ "words": [
+  {
+   "en": "grandfather",
+   "ar": "جدّ",
+   "ipa": "/ˈɡrænˌfɑːðər/",
+   "ex": "My grandfather tells great stories.",
+   "file": "grandfather"
+  },
+  {
+   "en": "grandmother",
+   "ar": "جدّة",
+   "ipa": "/ˈɡrænˌmʌðər/",
+   "ex": "My grandmother makes the best tea.",
+   "file": "grandmother"
+  },
+  {
+   "en": "uncle",
+   "ar": "عمّ / خال",
+   "ipa": "/ˈʌŋkəl/",
+   "ex": "My uncle lives in Cairo.",
+   "file": "uncle"
+  },
+  {
+   "en": "aunt",
+   "ar": "عمّة / خالة",
+   "ipa": "/ænt/",
+   "ex": "My aunt has three children.",
+   "file": "aunt"
+  },
+  {
+   "en": "cousin",
+   "ar": "ابن العم / ابن الخال",
+   "ipa": "/ˈkʌzən/",
+   "ex": "I play games with my cousin.",
+   "file": "cousin"
+  },
+  {
+   "en": "son",
+   "ar": "ابن",
+   "ipa": "/sʌn/",
+   "ex": "Their son is ten years old.",
+   "file": "son"
+  },
+  {
+   "en": "daughter",
+   "ar": "بنت",
+   "ipa": "/ˈdɔːtər/",
+   "ex": "Her daughter goes to school.",
+   "file": "daughter"
+  },
+  {
+   "en": "tooth",
+   "ar": "سِنّة",
+   "ipa": "/tuːθ/",
+   "ex": "I have a pain in my tooth.",
+   "file": "tooth"
+  },
+  {
+   "en": "neck",
+   "ar": "رقبة",
+   "ipa": "/nɛk/",
+   "ex": "Wear a scarf around your neck.",
+   "file": "neck"
+  },
+  {
+   "en": "back",
+   "ar": "ضهر",
+   "ipa": "/bæk/",
+   "ex": "My back hurts today.",
+   "file": "back"
+  },
+  {
+   "en": "stomach",
+   "ar": "بطن / معدة",
+   "ipa": "/ˈstʌmək/",
+   "ex": "My stomach is full.",
+   "file": "stomach"
+  },
+  {
+   "en": "leg",
+   "ar": "رِجل",
+   "ipa": "/lɛɡ/",
+   "ex": "He broke his leg.",
+   "file": "leg"
+  },
+  {
+   "en": "finger",
+   "ar": "صباع",
+   "ipa": "/ˈfɪŋɡər/",
+   "ex": "She cut her finger.",
+   "file": "finger"
+  },
+  {
+   "en": "knee",
+   "ar": "ركبة",
+   "ipa": "/niː/",
+   "ex": "The boy fell on his knee.",
+   "file": "knee"
+  },
+  {
+   "en": "sick",
+   "ar": "عيّان",
+   "ipa": "/sɪk/",
+   "ex": "I am sick today.",
+   "file": "sick"
+  },
+  {
+   "en": "medicine",
+   "ar": "دوا",
+   "ipa": "/ˈmɛdəsən/",
+   "ex": "Take this medicine after lunch.",
+   "file": "medicine"
+  },
+  {
+   "en": "fever",
+   "ar": "سخونية",
+   "ipa": "/ˈfiːvər/",
+   "ex": "The baby has a fever.",
+   "file": "fever"
+  },
+  {
+   "en": "headache",
+   "ar": "صداع",
+   "ipa": "/ˈhɛdeɪk/",
+   "ex": "I have a bad headache.",
+   "file": "headache"
+  },
+  {
+   "en": "dentist",
+   "ar": "دكتور سنان",
+   "ipa": "/ˈdɛntɪst/",
+   "ex": "I go to the dentist every year.",
+   "file": "dentist"
+  },
+  {
+   "en": "pharmacy",
+   "ar": "صيدلية",
+   "ipa": "/ˈfɑːrməsi/",
+   "ex": "The pharmacy is next to the bank.",
+   "file": "pharmacy"
+  },
+  {
+   "en": "ambulance",
+   "ar": "إسعاف",
+   "ipa": "/ˈæmbjələns/",
+   "ex": "Call an ambulance, please!",
+   "file": "ambulance"
+  },
+  {
+   "en": "sofa",
+   "ar": "كنبة",
+   "ipa": "/ˈsoʊfə/",
+   "ex": "We sit on the sofa.",
+   "file": "sofa"
+  },
+  {
+   "en": "mirror",
+   "ar": "مراية",
+   "ipa": "/ˈmɪrər/",
+   "ex": "She looks in the mirror.",
+   "file": "mirror"
+  },
+  {
+   "en": "stairs",
+   "ar": "سلّم",
+   "ipa": "/stɛrz/",
+   "ex": "Go up the stairs.",
+   "file": "stairs"
+  },
+  {
+   "en": "garden",
+   "ar": "جنينة",
+   "ipa": "/ˈɡɑːrdən/",
+   "ex": "There are flowers in the garden.",
+   "file": "garden"
+  },
+  {
+   "en": "roof",
+   "ar": "سطح",
+   "ipa": "/ruːf/",
+   "ex": "The cat is on the roof.",
+   "file": "roof"
+  },
+  {
+   "en": "wall",
+   "ar": "حيطة",
+   "ipa": "/wɔːl/",
+   "ex": "There is a clock on the wall.",
+   "file": "wall"
+  },
+  {
+   "en": "floor",
+   "ar": "أرضية",
+   "ipa": "/flɔːr/",
+   "ex": "The book is on the floor.",
+   "file": "floor"
+  },
+  {
+   "en": "fridge",
+   "ar": "تلاجة",
+   "ipa": "/frɪdʒ/",
+   "ex": "The milk is in the fridge.",
+   "file": "fridge"
+  },
+  {
+   "en": "oven",
+   "ar": "فرن",
+   "ipa": "/ˈʌvən/",
+   "ex": "The bread is in the oven.",
+   "file": "oven"
+  },
+  {
+   "en": "sink",
+   "ar": "حوض",
+   "ipa": "/sɪŋk/",
+   "ex": "Wash the cups in the sink.",
+   "file": "sink"
+  },
+  {
+   "en": "towel",
+   "ar": "فوطة",
+   "ipa": "/ˈtaʊəl/",
+   "ex": "I need a clean towel.",
+   "file": "towel"
+  },
+  {
+   "en": "soap",
+   "ar": "صابونة",
+   "ipa": "/soʊp/",
+   "ex": "Wash your hands with soap.",
+   "file": "soap"
+  },
+  {
+   "en": "blanket",
+   "ar": "بطانية",
+   "ipa": "/ˈblæŋkɪt/",
+   "ex": "It's cold. Give me a blanket.",
+   "file": "blanket"
+  },
+  {
+   "en": "pillow",
+   "ar": "مخدة",
+   "ipa": "/ˈpɪloʊ/",
+   "ex": "My pillow is soft.",
+   "file": "pillow"
+  },
+  {
+   "en": "jacket",
+   "ar": "جاكيت",
+   "ipa": "/ˈdʒækɪt/",
+   "ex": "Wear your jacket. It's cold.",
+   "file": "jacket"
+  },
+  {
+   "en": "scarf",
+   "ar": "كوفية / شال",
+   "ipa": "/skɑːrf/",
+   "ex": "She has a red scarf.",
+   "file": "scarf"
+  },
+  {
+   "en": "gloves",
+   "ar": "جوانتي",
+   "ipa": "/ɡlʌvz/",
+   "ex": "I wear gloves in winter.",
+   "file": "gloves"
+  },
+  {
+   "en": "socks",
+   "ar": "شُرَب",
+   "ipa": "/sɑːks/",
+   "ex": "Where are my socks?",
+   "file": "socks"
+  },
+  {
+   "en": "boots",
+   "ar": "بوت",
+   "ipa": "/buːts/",
+   "ex": "These boots are new.",
+   "file": "boots"
+  },
+  {
+   "en": "belt",
+   "ar": "حزام",
+   "ipa": "/bɛlt/",
+   "ex": "He wears a black belt.",
+   "file": "belt"
+  },
+  {
+   "en": "glasses",
+   "ar": "نضارة",
+   "ipa": "/ˈɡlæsɪz/",
+   "ex": "I can't read without my glasses.",
+   "file": "glasses"
+  },
+  {
+   "en": "breakfast",
+   "ar": "فطار",
+   "ipa": "/ˈbrɛkfəst/",
+   "ex": "I eat eggs for breakfast.",
+   "file": "breakfast"
+  },
+  {
+   "en": "lunch",
+   "ar": "غدا",
+   "ipa": "/lʌntʃ/",
+   "ex": "We have lunch at two o'clock.",
+   "file": "lunch"
+  },
+  {
+   "en": "dinner",
+   "ar": "عشا",
+   "ipa": "/ˈdɪnər/",
+   "ex": "Dinner is ready!",
+   "file": "dinner"
+  },
+  {
+   "en": "soup",
+   "ar": "شوربة",
+   "ipa": "/suːp/",
+   "ex": "This soup is hot.",
+   "file": "soup"
+  },
+  {
+   "en": "salad",
+   "ar": "سلطة",
+   "ipa": "/ˈsæləd/",
+   "ex": "I want a green salad.",
+   "file": "salad"
+  },
+  {
+   "en": "sandwich",
+   "ar": "ساندوتش",
+   "ipa": "/ˈsænwɪtʃ/",
+   "ex": "I have a cheese sandwich.",
+   "file": "sandwich"
+  },
+  {
+   "en": "cake",
+   "ar": "كيكة",
+   "ipa": "/keɪk/",
+   "ex": "This chocolate cake is delicious.",
+   "file": "cake"
+  },
+  {
+   "en": "butter",
+   "ar": "زبدة",
+   "ipa": "/ˈbʌtər/",
+   "ex": "Put butter on the bread.",
+   "file": "butter"
+  },
+  {
+   "en": "honey",
+   "ar": "عسل",
+   "ipa": "/ˈhʌni/",
+   "ex": "I like honey with tea.",
+   "file": "honey"
+  },
+  {
+   "en": "oil",
+   "ar": "زيت",
+   "ipa": "/ɔɪl/",
+   "ex": "Cook the eggs in a little oil.",
+   "file": "oil"
+  },
+  {
+   "en": "pepper",
+   "ar": "فلفل",
+   "ipa": "/ˈpɛpər/",
+   "ex": "I like red pepper in my salad.",
+   "file": "pepper"
+  },
+  {
+   "en": "pasta",
+   "ar": "مكرونة",
+   "ipa": "/ˈpɑːstə/",
+   "ex": "We eat pasta on Friday.",
+   "file": "pasta"
+  },
+  {
+   "en": "pizza",
+   "ar": "بيتزا",
+   "ipa": "/ˈpiːtsə/",
+   "ex": "Let's order a pizza.",
+   "file": "pizza"
+  },
+  {
+   "en": "ice cream",
+   "ar": "آيس كريم",
+   "ipa": "/ˈaɪs kriːm/",
+   "ex": "Children love ice cream.",
+   "file": "ice_cream"
+  },
+  {
+   "en": "strawberry",
+   "ar": "فراولة",
+   "ipa": "/ˈstrɔːbɛri/",
+   "ex": "This strawberry is sweet.",
+   "file": "strawberry"
+  },
+  {
+   "en": "watermelon",
+   "ar": "بطيخ",
+   "ipa": "/ˈwɔːtərˌmɛlən/",
+   "ex": "We eat watermelon in summer.",
+   "file": "watermelon"
+  },
+  {
+   "en": "peach",
+   "ar": "خوخ",
+   "ipa": "/piːtʃ/",
+   "ex": "The peach is soft and sweet.",
+   "file": "peach"
+  },
+  {
+   "en": "pear",
+   "ar": "كمترى",
+   "ipa": "/pɛr/",
+   "ex": "I want a green pear.",
+   "file": "pear"
+  },
+  {
+   "en": "cucumber",
+   "ar": "خيار",
+   "ipa": "/ˈkjuːkʌmbər/",
+   "ex": "Cut the cucumber for the salad.",
+   "file": "cucumber"
+  },
+  {
+   "en": "garlic",
+   "ar": "توم",
+   "ipa": "/ˈɡɑːrlɪk/",
+   "ex": "My mother cooks with garlic.",
+   "file": "garlic"
+  },
+  {
+   "en": "lettuce",
+   "ar": "خس",
+   "ipa": "/ˈlɛtɪs/",
+   "ex": "Wash the lettuce well.",
+   "file": "lettuce"
+  },
+  {
+   "en": "lion",
+   "ar": "أسد",
+   "ipa": "/ˈlaɪən/",
+   "ex": "The lion is very strong.",
+   "file": "lion"
+  },
+  {
+   "en": "elephant",
+   "ar": "فيل",
+   "ipa": "/ˈɛləfənt/",
+   "ex": "The elephant has big ears.",
+   "file": "elephant"
+  },
+  {
+   "en": "monkey",
+   "ar": "قرد",
+   "ipa": "/ˈmʌŋki/",
+   "ex": "The monkey eats a banana.",
+   "file": "monkey"
+  },
+  {
+   "en": "camel",
+   "ar": "جمل",
+   "ipa": "/ˈkæməl/",
+   "ex": "A camel can walk in the desert.",
+   "file": "camel"
+  },
+  {
+   "en": "sheep",
+   "ar": "خروف",
+   "ipa": "/ʃiːp/",
+   "ex": "The sheep is white.",
+   "file": "sheep"
+  },
+  {
+   "en": "goat",
+   "ar": "معزة",
+   "ipa": "/ɡoʊt/",
+   "ex": "The farmer has a goat.",
+   "file": "goat"
+  },
+  {
+   "en": "rabbit",
+   "ar": "أرنب",
+   "ipa": "/ˈræbɪt/",
+   "ex": "My rabbit likes carrots.",
+   "file": "rabbit"
+  },
+  {
+   "en": "duck",
+   "ar": "بطة",
+   "ipa": "/dʌk/",
+   "ex": "The duck swims in the lake.",
+   "file": "duck"
+  },
+  {
+   "en": "bee",
+   "ar": "نحلة",
+   "ipa": "/biː/",
+   "ex": "The bee makes honey.",
+   "file": "bee"
+  },
+  {
+   "en": "butterfly",
+   "ar": "فراشة",
+   "ipa": "/ˈbʌtərflaɪ/",
+   "ex": "Look at that beautiful butterfly!",
+   "file": "butterfly"
+  },
+  {
+   "en": "snake",
+   "ar": "تعبان",
+   "ipa": "/sneɪk/",
+   "ex": "The snake is long.",
+   "file": "snake"
+  },
+  {
+   "en": "frog",
+   "ar": "ضفدعة",
+   "ipa": "/frɔːɡ/",
+   "ex": "A frog can jump high.",
+   "file": "frog"
+  },
+  {
+   "en": "turtle",
+   "ar": "سلحفة",
+   "ipa": "/ˈtɜːrtəl/",
+   "ex": "The turtle is very slow.",
+   "file": "turtle"
+  },
+  {
+   "en": "ant",
+   "ar": "نملة",
+   "ipa": "/ænt/",
+   "ex": "The ant is very small.",
+   "file": "ant"
+  },
+  {
+   "en": "sea",
+   "ar": "بحر",
+   "ipa": "/siː/",
+   "ex": "We swim in the sea.",
+   "file": "sea"
+  },
+  {
+   "en": "river",
+   "ar": "نهر",
+   "ipa": "/ˈrɪvər/",
+   "ex": "The Nile is a long river.",
+   "file": "river"
+  },
+  {
+   "en": "mountain",
+   "ar": "جبل",
+   "ipa": "/ˈmaʊntən/",
+   "ex": "The mountain is very high.",
+   "file": "mountain"
+  },
+  {
+   "en": "desert",
+   "ar": "صحرا",
+   "ipa": "/ˈdɛzərt/",
+   "ex": "The desert is hot and dry.",
+   "file": "desert"
+  },
+  {
+   "en": "forest",
+   "ar": "غابة",
+   "ipa": "/ˈfɔːrɪst/",
+   "ex": "There are many trees in the forest.",
+   "file": "forest"
+  },
+  {
+   "en": "tree",
+   "ar": "شجرة",
+   "ipa": "/triː/",
+   "ex": "The bird is in the tree.",
+   "file": "tree"
+  },
+  {
+   "en": "flower",
+   "ar": "وردة",
+   "ipa": "/ˈflaʊər/",
+   "ex": "This flower smells nice.",
+   "file": "flower"
+  },
+  {
+   "en": "beach",
+   "ar": "شط",
+   "ipa": "/biːtʃ/",
+   "ex": "We go to the beach in summer.",
+   "file": "beach"
+  },
+  {
+   "en": "island",
+   "ar": "جزيرة",
+   "ipa": "/ˈaɪlənd/",
+   "ex": "They live on a small island.",
+   "file": "island"
+  },
+  {
+   "en": "lake",
+   "ar": "بحيرة",
+   "ipa": "/leɪk/",
+   "ex": "The lake is quiet and blue.",
+   "file": "lake"
+  },
+  {
+   "en": "moon",
+   "ar": "قمر",
+   "ipa": "/muːn/",
+   "ex": "The moon is bright tonight.",
+   "file": "moon"
+  },
+  {
+   "en": "star",
+   "ar": "نجمة",
+   "ipa": "/stɑːr/",
+   "ex": "I can see a star in the sky.",
+   "file": "star"
+  },
+  {
+   "en": "sand",
+   "ar": "رملة",
+   "ipa": "/sænd/",
+   "ex": "The children play in the sand.",
+   "file": "sand"
+  },
+  {
+   "en": "stone",
+   "ar": "حجر",
+   "ipa": "/stoʊn/",
+   "ex": "He found a smooth stone.",
+   "file": "stone"
+  },
+  {
+   "en": "summer",
+   "ar": "صيف",
+   "ipa": "/ˈsʌmər/",
+   "ex": "It is very hot in summer.",
+   "file": "summer"
+  },
+  {
+   "en": "winter",
+   "ar": "شتا",
+   "ipa": "/ˈwɪntər/",
+   "ex": "It rains in winter.",
+   "file": "winter"
+  },
+  {
+   "en": "spring",
+   "ar": "ربيع",
+   "ipa": "/sprɪŋ/",
+   "ex": "Flowers grow in spring.",
+   "file": "spring"
+  },
+  {
+   "en": "autumn",
+   "ar": "خريف",
+   "ipa": "/ˈɔːtəm/",
+   "ex": "Leaves fall in autumn.",
+   "file": "autumn"
+  },
+  {
+   "en": "storm",
+   "ar": "عاصفة",
+   "ipa": "/stɔːrm/",
+   "ex": "There is a big storm tonight.",
+   "file": "storm"
+  },
+  {
+   "en": "warm",
+   "ar": "دافي",
+   "ipa": "/wɔːrm/",
+   "ex": "The room is warm.",
+   "file": "warm"
+  },
+  {
+   "en": "cool",
+   "ar": "لطيف / بارد شوية",
+   "ipa": "/kuːl/",
+   "ex": "The evening is cool.",
+   "file": "cool"
+  },
+  {
+   "en": "library",
+   "ar": "مكتبة",
+   "ipa": "/ˈlaɪbrɛri/",
+   "ex": "I read books in the library.",
+   "file": "library"
+  },
+  {
+   "en": "museum",
+   "ar": "متحف",
+   "ipa": "/mjuːˈziːəm/",
+   "ex": "We visited the museum yesterday.",
+   "file": "museum"
+  },
+  {
+   "en": "airport",
+   "ar": "مطار",
+   "ipa": "/ˈɛrpɔːrt/",
+   "ex": "My father is at the airport.",
+   "file": "airport"
+  },
+  {
+   "en": "station",
+   "ar": "محطة",
+   "ipa": "/ˈsteɪʃən/",
+   "ex": "The train is at the station.",
+   "file": "station"
+  },
+  {
+   "en": "hotel",
+   "ar": "فندق",
+   "ipa": "/hoʊˈtɛl/",
+   "ex": "We stayed in a nice hotel.",
+   "file": "hotel"
+  },
+  {
+   "en": "restaurant",
+   "ar": "مطعم",
+   "ipa": "/ˈrɛstərɑːnt/",
+   "ex": "Let's eat at a restaurant.",
+   "file": "restaurant"
+  },
+  {
+   "en": "post office",
+   "ar": "مكتب البريد",
+   "ipa": "/ˈpoʊst ˌɔːfɪs/",
+   "ex": "I send letters from the post office.",
+   "file": "post_office"
+  },
+  {
+   "en": "bridge",
+   "ar": "كوبري",
+   "ipa": "/brɪdʒ/",
+   "ex": "The bridge is over the river.",
+   "file": "bridge"
+  },
+  {
+   "en": "building",
+   "ar": "مبنى",
+   "ipa": "/ˈbɪldɪŋ/",
+   "ex": "That building is very tall.",
+   "file": "building"
+  },
+  {
+   "en": "office",
+   "ar": "مكتب",
+   "ipa": "/ˈɔːfɪs/",
+   "ex": "My mother works in an office.",
+   "file": "office"
+  },
+  {
+   "en": "factory",
+   "ar": "مصنع",
+   "ipa": "/ˈfæktəri/",
+   "ex": "He works in a car factory.",
+   "file": "factory"
+  },
+  {
+   "en": "zoo",
+   "ar": "جنينة حيوانات",
+   "ipa": "/zuː/",
+   "ex": "We saw a giraffe at the zoo.",
+   "file": "zoo"
+  },
+  {
+   "en": "stadium",
+   "ar": "استاد",
+   "ipa": "/ˈsteɪdiəm/",
+   "ex": "The stadium is full of people.",
+   "file": "stadium"
+  },
+  {
+   "en": "cinema",
+   "ar": "سينما",
+   "ipa": "/ˈsɪnəmə/",
+   "ex": "Let's go to the cinema.",
+   "file": "cinema"
+  },
+  {
+   "en": "ship",
+   "ar": "سفينة",
+   "ipa": "/ʃɪp/",
+   "ex": "The ship is on the sea.",
+   "file": "ship"
+  },
+  {
+   "en": "boat",
+   "ar": "مركب",
+   "ipa": "/boʊt/",
+   "ex": "We went on a small boat.",
+   "file": "boat"
+  },
+  {
+   "en": "motorcycle",
+   "ar": "موتوسيكل",
+   "ipa": "/ˈmoʊtərˌsaɪkəl/",
+   "ex": "He rides a red motorcycle.",
+   "file": "motorcycle"
+  },
+  {
+   "en": "ticket",
+   "ar": "تذكرة",
+   "ipa": "/ˈtɪkɪt/",
+   "ex": "I have a train ticket.",
+   "file": "ticket"
+  },
+  {
+   "en": "passport",
+   "ar": "باسبور",
+   "ipa": "/ˈpæspɔːrt/",
+   "ex": "Don't forget your passport.",
+   "file": "passport"
+  },
+  {
+   "en": "map",
+   "ar": "خريطة",
+   "ipa": "/mæp/",
+   "ex": "Look at the map.",
+   "file": "map"
+  },
+  {
+   "en": "suitcase",
+   "ar": "شنطة سفر",
+   "ipa": "/ˈsuːtkeɪs/",
+   "ex": "My suitcase is heavy.",
+   "file": "suitcase"
+  },
+  {
+   "en": "pilot",
+   "ar": "طيّار",
+   "ipa": "/ˈpaɪlət/",
+   "ex": "The pilot flies the plane.",
+   "file": "pilot"
+  },
+  {
+   "en": "chef",
+   "ar": "شيف",
+   "ipa": "/ʃɛf/",
+   "ex": "The chef cooks delicious food.",
+   "file": "chef"
+  },
+  {
+   "en": "waiter",
+   "ar": "جرسون",
+   "ipa": "/ˈweɪtər/",
+   "ex": "The waiter brings the food.",
+   "file": "waiter"
+  },
+  {
+   "en": "firefighter",
+   "ar": "مطافي",
+   "ipa": "/ˈfaɪərˌfaɪtər/",
+   "ex": "The firefighter is very brave.",
+   "file": "firefighter"
+  },
+  {
+   "en": "lawyer",
+   "ar": "محامي",
+   "ipa": "/ˈlɔːjər/",
+   "ex": "My uncle is a lawyer.",
+   "file": "lawyer"
+  },
+  {
+   "en": "mechanic",
+   "ar": "ميكانيكي",
+   "ipa": "/məˈkænɪk/",
+   "ex": "The mechanic fixed my car.",
+   "file": "mechanic"
+  },
+  {
+   "en": "artist",
+   "ar": "رسّام / فنان",
+   "ipa": "/ˈɑːrtɪst/",
+   "ex": "The artist paints pictures.",
+   "file": "artist"
+  },
+  {
+   "en": "classroom",
+   "ar": "فصل",
+   "ipa": "/ˈklæsruːm/",
+   "ex": "Our classroom is big.",
+   "file": "classroom"
+  },
+  {
+   "en": "homework",
+   "ar": "واجب",
+   "ipa": "/ˈhoʊmwɜːrk/",
+   "ex": "I do my homework after school.",
+   "file": "homework"
+  },
+  {
+   "en": "exam",
+   "ar": "امتحان",
+   "ipa": "/ɪɡˈzæm/",
+   "ex": "I have an exam tomorrow.",
+   "file": "exam"
+  },
+  {
+   "en": "lesson",
+   "ar": "درس",
+   "ipa": "/ˈlɛsən/",
+   "ex": "Today's lesson is easy.",
+   "file": "lesson"
+  },
+  {
+   "en": "pencil",
+   "ar": "قلم رصاص",
+   "ipa": "/ˈpɛnsəl/",
+   "ex": "Can I borrow your pencil?",
+   "file": "pencil"
+  },
+  {
+   "en": "notebook",
+   "ar": "كشكول",
+   "ipa": "/ˈnoʊtbʊk/",
+   "ex": "Write it in your notebook.",
+   "file": "notebook"
+  },
+  {
+   "en": "dictionary",
+   "ar": "قاموس",
+   "ipa": "/ˈdɪkʃənɛri/",
+   "ex": "Look up the word in the dictionary.",
+   "file": "dictionary"
+  },
+  {
+   "en": "math",
+   "ar": "رياضيات",
+   "ipa": "/mæθ/",
+   "ex": "I like math.",
+   "file": "math"
+  },
+  {
+   "en": "science",
+   "ar": "علوم",
+   "ipa": "/ˈsaɪəns/",
+   "ex": "Science is my favorite subject.",
+   "file": "science"
+  },
+  {
+   "en": "history",
+   "ar": "تاريخ",
+   "ipa": "/ˈhɪstəri/",
+   "ex": "We study the history of Egypt.",
+   "file": "history"
+  },
+  {
+   "en": "internet",
+   "ar": "إنترنت",
+   "ipa": "/ˈɪntərnɛt/",
+   "ex": "The internet is slow today.",
+   "file": "internet"
+  },
+  {
+   "en": "email",
+   "ar": "إيميل",
+   "ipa": "/ˈiːmeɪl/",
+   "ex": "Send me an email.",
+   "file": "email"
+  },
+  {
+   "en": "camera",
+   "ar": "كاميرا",
+   "ipa": "/ˈkæmərə/",
+   "ex": "I take photos with my camera.",
+   "file": "camera"
+  },
+  {
+   "en": "television",
+   "ar": "تلفزيون",
+   "ipa": "/ˈtɛləvɪʒən/",
+   "ex": "We watch television at night.",
+   "file": "television"
+  },
+  {
+   "en": "football",
+   "ar": "كورة قدم",
+   "ipa": "/ˈfʊtbɔːl/",
+   "ex": "I play football with my friends.",
+   "file": "football"
+  },
+  {
+   "en": "basketball",
+   "ar": "كورة سلة",
+   "ipa": "/ˈbæskɪtbɔːl/",
+   "ex": "He is good at basketball.",
+   "file": "basketball"
+  },
+  {
+   "en": "swimming",
+   "ar": "سباحة",
+   "ipa": "/ˈswɪmɪŋ/",
+   "ex": "Swimming is good for you.",
+   "file": "swimming"
+  },
+  {
+   "en": "tennis",
+   "ar": "تنس",
+   "ipa": "/ˈtɛnɪs/",
+   "ex": "She plays tennis on Saturday.",
+   "file": "tennis"
+  },
+  {
+   "en": "music",
+   "ar": "موسيقى",
+   "ipa": "/ˈmjuːzɪk/",
+   "ex": "I listen to music.",
+   "file": "music"
+  },
+  {
+   "en": "game",
+   "ar": "لعبة",
+   "ipa": "/ɡeɪm/",
+   "ex": "Let's play a game.",
+   "file": "game"
+  },
+  {
+   "en": "picture",
+   "ar": "صورة",
+   "ipa": "/ˈpɪktʃər/",
+   "ex": "There is a picture on the wall.",
+   "file": "picture"
+  },
+  {
+   "en": "wake up",
+   "ar": "يصحى",
+   "ipa": "/weɪk ʌp/",
+   "ex": "I wake up at seven.",
+   "file": "wake_up"
+  },
+  {
+   "en": "get dressed",
+   "ar": "يلبس",
+   "ipa": "/ɡɛt drɛst/",
+   "ex": "Get dressed quickly!",
+   "file": "get_dressed"
+  },
+  {
+   "en": "brush",
+   "ar": "يغسل سنانه بالفرشة",
+   "ipa": "/brʌʃ/",
+   "ex": "Brush your teeth before bed.",
+   "file": "brush"
+  },
+  {
+   "en": "shower",
+   "ar": "ياخد دُش",
+   "ipa": "/ˈʃaʊər/",
+   "ex": "I take a shower every morning.",
+   "file": "shower"
+  },
+  {
+   "en": "sweep",
+   "ar": "يكنس",
+   "ipa": "/swiːp/",
+   "ex": "Please sweep the floor.",
+   "file": "sweep"
+  },
+  {
+   "en": "bake",
+   "ar": "يخبز",
+   "ipa": "/beɪk/",
+   "ex": "We bake a cake for the party.",
+   "file": "bake"
+  },
+  {
+   "en": "wait",
+   "ar": "يستنى",
+   "ipa": "/weɪt/",
+   "ex": "Please wait here.",
+   "file": "wait"
+  },
+  {
+   "en": "travel",
+   "ar": "يسافر",
+   "ipa": "/ˈtrævəl/",
+   "ex": "I want to travel to London.",
+   "file": "travel"
+  },
+  {
+   "en": "visit",
+   "ar": "يزور",
+   "ipa": "/ˈvɪzɪt/",
+   "ex": "We visit our grandmother on Friday.",
+   "file": "visit"
+  },
+  {
+   "en": "arrive",
+   "ar": "يوصل",
+   "ipa": "/əˈraɪv/",
+   "ex": "The bus arrives at eight.",
+   "file": "arrive"
+  },
+  {
+   "en": "leave",
+   "ar": "يمشي / يغادر",
+   "ipa": "/liːv/",
+   "ex": "I leave home at seven.",
+   "file": "leave"
+  },
+  {
+   "en": "meet",
+   "ar": "يقابل",
+   "ipa": "/miːt/",
+   "ex": "Nice to meet you.",
+   "file": "meet"
+  },
+  {
+   "en": "call",
+   "ar": "يتصل",
+   "ipa": "/kɔːl/",
+   "ex": "Call me tonight.",
+   "file": "call"
+  },
+  {
+   "en": "send",
+   "ar": "يبعت",
+   "ipa": "/sɛnd/",
+   "ex": "Send me a message.",
+   "file": "send"
+  },
+  {
+   "en": "learn",
+   "ar": "يتعلم",
+   "ipa": "/lɜːrn/",
+   "ex": "I learn English every day.",
+   "file": "learn"
+  },
+  {
+   "en": "teach",
+   "ar": "يعلّم",
+   "ipa": "/tiːtʃ/",
+   "ex": "She teaches math.",
+   "file": "teach"
+  },
+  {
+   "en": "study",
+   "ar": "يذاكر",
+   "ipa": "/ˈstʌdi/",
+   "ex": "I study for my exam.",
+   "file": "study"
+  },
+  {
+   "en": "remember",
+   "ar": "يفتكر",
+   "ipa": "/rɪˈmɛmbər/",
+   "ex": "I remember your name.",
+   "file": "remember"
+  },
+  {
+   "en": "forget",
+   "ar": "ينسى",
+   "ipa": "/fərˈɡɛt/",
+   "ex": "Don't forget your keys.",
+   "file": "forget"
+  },
+  {
+   "en": "understand",
+   "ar": "يفهم",
+   "ipa": "/ˌʌndərˈstænd/",
+   "ex": "I understand the lesson.",
+   "file": "understand"
+  },
+  {
+   "en": "answer",
+   "ar": "يجاوب",
+   "ipa": "/ˈænsər/",
+   "ex": "Answer the question, please.",
+   "file": "answer"
+  },
+  {
+   "en": "sing",
+   "ar": "يغنّي",
+   "ipa": "/sɪŋ/",
+   "ex": "She sings beautifully.",
+   "file": "sing"
+  },
+  {
+   "en": "dance",
+   "ar": "يرقص",
+   "ipa": "/dæns/",
+   "ex": "The children dance at the party.",
+   "file": "dance"
+  },
+  {
+   "en": "draw",
+   "ar": "يرسم",
+   "ipa": "/drɔː/",
+   "ex": "I like to draw animals.",
+   "file": "draw"
+  },
+  {
+   "en": "swim",
+   "ar": "يعوم",
+   "ipa": "/swɪm/",
+   "ex": "Can you swim?",
+   "file": "swim"
+  },
+  {
+   "en": "climb",
+   "ar": "يتسلق",
+   "ipa": "/klaɪm/",
+   "ex": "The boy climbs the tree.",
+   "file": "climb"
+  },
+  {
+   "en": "jump",
+   "ar": "ينط",
+   "ipa": "/dʒʌmp/",
+   "ex": "The cat can jump high.",
+   "file": "jump"
+  },
+  {
+   "en": "carry",
+   "ar": "يشيل",
+   "ipa": "/ˈkæri/",
+   "ex": "Can you carry this bag?",
+   "file": "carry"
+  },
+  {
+   "en": "break",
+   "ar": "يكسر",
+   "ipa": "/breɪk/",
+   "ex": "Be careful! Don't break the glass.",
+   "file": "break"
+  },
+  {
+   "en": "fix",
+   "ar": "يصلّح",
+   "ipa": "/fɪks/",
+   "ex": "My father can fix anything.",
+   "file": "fix"
+  },
+  {
+   "en": "find",
+   "ar": "يلاقي",
+   "ipa": "/faɪnd/",
+   "ex": "I can't find my phone.",
+   "file": "find"
+  },
+  {
+   "en": "lose",
+   "ar": "يتوه منه",
+   "ipa": "/luːz/",
+   "ex": "Don't lose your ticket.",
+   "file": "lose"
+  },
+  {
+   "en": "pay",
+   "ar": "يدفع",
+   "ipa": "/peɪ/",
+   "ex": "I pay for the food.",
+   "file": "pay"
+  },
+  {
+   "en": "cost",
+   "ar": "يتكلف",
+   "ipa": "/kɔːst/",
+   "ex": "How much does it cost?",
+   "file": "cost"
+  },
+  {
+   "en": "choose",
+   "ar": "يختار",
+   "ipa": "/tʃuːz/",
+   "ex": "Choose one color.",
+   "file": "choose"
+  },
+  {
+   "en": "heavy",
+   "ar": "تقيل",
+   "ipa": "/ˈhɛvi/",
+   "ex": "This box is heavy.",
+   "file": "heavy"
+  },
+  {
+   "en": "light",
+   "ar": "خفيف",
+   "ipa": "/laɪt/",
+   "ex": "The bag is light.",
+   "file": "light"
+  },
+  {
+   "en": "cheap",
+   "ar": "رخيص",
+   "ipa": "/tʃiːp/",
+   "ex": "This shirt is cheap.",
+   "file": "cheap"
+  },
+  {
+   "en": "expensive",
+   "ar": "غالي",
+   "ipa": "/ɪkˈspɛnsɪv/",
+   "ex": "That car is very expensive.",
+   "file": "expensive"
+  },
+  {
+   "en": "full",
+   "ar": "مليان",
+   "ipa": "/fʊl/",
+   "ex": "The glass is full.",
+   "file": "full"
+  },
+  {
+   "en": "empty",
+   "ar": "فاضي",
+   "ipa": "/ˈɛmpti/",
+   "ex": "The box is empty.",
+   "file": "empty"
+  },
+  {
+   "en": "quiet",
+   "ar": "هادي",
+   "ipa": "/ˈkwaɪət/",
+   "ex": "Please be quiet.",
+   "file": "quiet"
+  },
+  {
+   "en": "angry",
+   "ar": "متعصب",
+   "ipa": "/ˈæŋɡri/",
+   "ex": "Why are you angry?",
+   "file": "angry"
+  },
+  {
+   "en": "afraid",
+   "ar": "خايف",
+   "ipa": "/əˈfreɪd/",
+   "ex": "I am afraid of snakes.",
+   "file": "afraid"
+  },
+  {
+   "en": "hungry",
+   "ar": "جعان",
+   "ipa": "/ˈhʌŋɡri/",
+   "ex": "I am hungry. Let's eat.",
+   "file": "hungry"
+  },
+  {
+   "en": "thirsty",
+   "ar": "عطشان",
+   "ipa": "/ˈθɜːrsti/",
+   "ex": "I am thirsty. Can I have some water?",
+   "file": "thirsty"
+  },
+  {
+   "en": "busy",
+   "ar": "مشغول",
+   "ipa": "/ˈbɪzi/",
+   "ex": "My father is busy today.",
+   "file": "busy"
+  },
+  {
+   "en": "bored",
+   "ar": "زهقان",
+   "ipa": "/bɔːrd/",
+   "ex": "I am bored. Let's go out.",
+   "file": "bored"
+  },
+  {
+   "en": "excited",
+   "ar": "متحمس",
+   "ipa": "/ɪkˈsaɪtɪd/",
+   "ex": "I am excited about the trip.",
+   "file": "excited"
+  },
+  {
+   "en": "strong",
+   "ar": "قوي",
+   "ipa": "/strɔːŋ/",
+   "ex": "He is very strong.",
+   "file": "strong"
+  },
+  {
+   "en": "weak",
+   "ar": "ضعيف",
+   "ipa": "/wiːk/",
+   "ex": "I feel weak when I'm sick.",
+   "file": "weak"
+  },
+  {
+   "en": "rich",
+   "ar": "غني",
+   "ipa": "/rɪtʃ/",
+   "ex": "He is a rich man.",
+   "file": "rich"
+  },
+  {
+   "en": "poor",
+   "ar": "فقير",
+   "ipa": "/pʊr/",
+   "ex": "We help poor people.",
+   "file": "poor"
+  },
+  {
+   "en": "young",
+   "ar": "صغير في السن",
+   "ipa": "/jʌŋ/",
+   "ex": "My brother is young.",
+   "file": "young"
+  },
+  {
+   "en": "tall",
+   "ar": "طويل",
+   "ipa": "/tɔːl/",
+   "ex": "My father is tall.",
+   "file": "tall"
+  },
+  {
+   "en": "dangerous",
+   "ar": "خطر",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "ex": "The street is dangerous at night.",
+   "file": "dangerous"
+  },
+  {
+   "en": "yesterday",
+   "ar": "امبارح",
+   "ipa": "/ˈjɛstərdeɪ/",
+   "ex": "I went to school yesterday.",
+   "file": "yesterday"
+  },
+  {
+   "en": "weekend",
+   "ar": "الويك إند",
+   "ipa": "/ˈwiːkɛnd/",
+   "ex": "What do you do at the weekend?",
+   "file": "weekend"
+  },
+  {
+   "en": "birthday",
+   "ar": "عيد ميلاد",
+   "ipa": "/ˈbɜːrθdeɪ/",
+   "ex": "Happy birthday!",
+   "file": "birthday"
+  },
+  {
+   "en": "holiday",
+   "ar": "أجازة",
+   "ipa": "/ˈhɑːlədeɪ/",
+   "ex": "We are on holiday.",
+   "file": "holiday"
+  },
+  {
+   "en": "party",
+   "ar": "حفلة",
+   "ipa": "/ˈpɑːrti/",
+   "ex": "Come to my party on Friday.",
+   "file": "party"
+  },
+  {
+   "en": "gift",
+   "ar": "هدية",
+   "ipa": "/ɡɪft/",
+   "ex": "This gift is for you.",
+   "file": "gift"
+  },
+  {
+   "en": "clock",
+   "ar": "ساعة حيطة",
+   "ipa": "/klɑːk/",
+   "ex": "The clock is on the wall.",
+   "file": "clock"
+  }
+ ],
+ "lessons": [
+  {
+   "title": "العيلة ٢",
+   "words": [
+    "grandfather",
+    "grandmother",
+    "uncle",
+    "aunt",
+    "cousin",
+    "son",
+    "daughter"
+   ]
+  },
+  {
+   "title": "جسم الإنسان ٢",
+   "words": [
+    "tooth",
+    "neck",
+    "back",
+    "stomach",
+    "leg",
+    "finger",
+    "knee"
+   ]
+  },
+  {
+   "title": "الصحة",
+   "words": [
+    "sick",
+    "medicine",
+    "fever",
+    "headache",
+    "dentist",
+    "pharmacy",
+    "ambulance"
+   ]
+  },
+  {
+   "title": "البيت ٢",
+   "words": [
+    "sofa",
+    "mirror",
+    "stairs",
+    "garden",
+    "roof",
+    "wall",
+    "floor"
+   ]
+  },
+  {
+   "title": "حاجات البيت",
+   "words": [
+    "fridge",
+    "oven",
+    "sink",
+    "towel",
+    "soap",
+    "blanket",
+    "pillow"
+   ]
+  },
+  {
+   "title": "الملابس ٢",
+   "words": [
+    "jacket",
+    "scarf",
+    "gloves",
+    "socks",
+    "boots",
+    "belt",
+    "glasses"
+   ]
+  },
+  {
+   "title": "الوجبات",
+   "words": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "soup",
+    "salad",
+    "sandwich",
+    "cake"
+   ]
+  },
+  {
+   "title": "الأكل ٣",
+   "words": [
+    "butter",
+    "honey",
+    "oil",
+    "pepper",
+    "pasta",
+    "pizza",
+    "ice cream"
+   ]
+  },
+  {
+   "title": "فواكه وخضار ٢",
+   "words": [
+    "strawberry",
+    "watermelon",
+    "peach",
+    "pear",
+    "cucumber",
+    "garlic",
+    "lettuce"
+   ]
+  },
+  {
+   "title": "الحيوانات ٢",
+   "words": [
+    "lion",
+    "elephant",
+    "monkey",
+    "camel",
+    "sheep",
+    "goat",
+    "rabbit"
+   ]
+  },
+  {
+   "title": "الحيوانات ٣",
+   "words": [
+    "duck",
+    "bee",
+    "butterfly",
+    "snake",
+    "frog",
+    "turtle",
+    "ant"
+   ]
+  },
+  {
+   "title": "الطبيعة",
+   "words": [
+    "sea",
+    "river",
+    "mountain",
+    "desert",
+    "forest",
+    "tree",
+    "flower"
+   ]
+  },
+  {
+   "title": "الطبيعة ٢",
+   "words": [
+    "beach",
+    "island",
+    "lake",
+    "moon",
+    "star",
+    "sand",
+    "stone"
+   ]
+  },
+  {
+   "title": "الفصول",
+   "words": [
+    "summer",
+    "winter",
+    "spring",
+    "autumn",
+    "storm",
+    "warm",
+    "cool"
+   ]
+  },
+  {
+   "title": "أماكن ٢",
+   "words": [
+    "library",
+    "museum",
+    "airport",
+    "station",
+    "hotel",
+    "restaurant",
+    "post office"
+   ]
+  },
+  {
+   "title": "أماكن ٣",
+   "words": [
+    "bridge",
+    "building",
+    "office",
+    "factory",
+    "zoo",
+    "stadium",
+    "cinema"
+   ]
+  },
+  {
+   "title": "السفر",
+   "words": [
+    "ship",
+    "boat",
+    "motorcycle",
+    "ticket",
+    "passport",
+    "map",
+    "suitcase"
+   ]
+  },
+  {
+   "title": "المهن ٢",
+   "words": [
+    "pilot",
+    "chef",
+    "waiter",
+    "firefighter",
+    "lawyer",
+    "mechanic",
+    "artist"
+   ]
+  },
+  {
+   "title": "المدرسة ٢",
+   "words": [
+    "classroom",
+    "homework",
+    "exam",
+    "lesson",
+    "pencil",
+    "notebook",
+    "dictionary"
+   ]
+  },
+  {
+   "title": "المواد والتكنولوجيا",
+   "words": [
+    "math",
+    "science",
+    "history",
+    "internet",
+    "email",
+    "camera",
+    "television"
+   ]
+  },
+  {
+   "title": "الرياضة والهوايات",
+   "words": [
+    "football",
+    "basketball",
+    "swimming",
+    "tennis",
+    "music",
+    "game",
+    "picture"
+   ]
+  },
+  {
+   "title": "الروتين اليومي",
+   "words": [
+    "wake up",
+    "get dressed",
+    "brush",
+    "shower",
+    "sweep",
+    "bake",
+    "wait"
+   ]
+  },
+  {
+   "title": "أفعال السفر",
+   "words": [
+    "travel",
+    "visit",
+    "arrive",
+    "leave",
+    "meet",
+    "call",
+    "send"
+   ]
+  },
+  {
+   "title": "أفعال التعلم",
+   "words": [
+    "learn",
+    "teach",
+    "study",
+    "remember",
+    "forget",
+    "understand",
+    "answer"
+   ]
+  },
+  {
+   "title": "أفعال الحركة",
+   "words": [
+    "sing",
+    "dance",
+    "draw",
+    "swim",
+    "climb",
+    "jump",
+    "carry"
+   ]
+  },
+  {
+   "title": "أفعال كل يوم",
+   "words": [
+    "break",
+    "fix",
+    "find",
+    "lose",
+    "pay",
+    "cost",
+    "choose"
+   ]
+  },
+  {
+   "title": "صفات ٤",
+   "words": [
+    "heavy",
+    "light",
+    "cheap",
+    "expensive",
+    "full",
+    "empty",
+    "quiet"
+   ]
+  },
+  {
+   "title": "المشاعر",
+   "words": [
+    "angry",
+    "afraid",
+    "hungry",
+    "thirsty",
+    "busy",
+    "bored",
+    "excited"
+   ]
+  },
+  {
+   "title": "صفات ٥",
+   "words": [
+    "strong",
+    "weak",
+    "rich",
+    "poor",
+    "young",
+    "tall",
+    "dangerous"
+   ]
+  },
+  {
+   "title": "الوقت والمناسبات",
+   "words": [
+    "yesterday",
+    "weekend",
+    "birthday",
+    "holiday",
+    "party",
+    "gift",
+    "clock"
+   ]
+  }
+ ]
+}

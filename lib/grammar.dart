@@ -43,7 +43,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
               setState(() {});
               Ads.maybeShowInterstitial();
               if (Progress.grammarDone.length == g.length) {
-                await maybeAskForRating(context, 'خلّصت جرامر المستوى الأول 🎉');
+                await maybeAskForRating(context, 'خلّصت جرامر ${Content.levelName} 🎉');
               }
             },
             child: Row(children: [
@@ -64,7 +64,7 @@ class _GrammarListScreenState extends State<GrammarListScreen> {
         },
       );
     if (widget.embedded) return body;
-    return Scaffold(bottomNavigationBar: const AdBanner(), appBar: appBar('الجرامر – المستوى الأول'), body: body);
+    return Scaffold(bottomNavigationBar: const AdBanner(), appBar: appBar('الجرامر – ${Content.levelName}'), body: body);
   }
 }
 

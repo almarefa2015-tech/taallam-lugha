@@ -104,18 +104,18 @@ class _QuizScreenState extends State<QuizScreen> {
     if (widget.levelTest) {
       await Progress.saveLevelTest(pct);
     } else {
-      await Progress.saveLessonQuiz(widget.lesson!.index, pct);
+      await Progress.saveLessonQuiz(widget.lesson!, pct);
     }
     setState(() => done = true);
     if (widget.levelTest && pct >= 70 && mounted) {
       await Future.delayed(const Duration(milliseconds: 600));
-      if (mounted) await maybeAskForRating(context, 'مبروك! نجحت في المستوى الأول 🎉');
+      if (mounted) await maybeAskForRating(context, 'مبروك! نجحت في ${Content.levelName} 🎉');
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    final title = widget.levelTest ? 'اختبار المستوى الأول' : 'اختبار: ${widget.lesson!.title}';
+    final title = widget.levelTest ? 'اختبار ${Content.levelName}' : 'اختبار: ${widget.lesson!.title}';
     return Scaffold(
       appBar: appBar(title),
       body: SafeArea(child: done ? _summary() : _question()),
@@ -239,7 +239,7 @@ class _QuizScreenState extends State<QuizScreen> {
         ),
         child: Column(children: [
           const Icon(Icons.workspace_premium_rounded, color: Color(0xFFFFC94A), size: 56),
-          const Text('شهادة إتمام المستوى الأول A1', textAlign: TextAlign.center, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900, color: Colors.white)),
+          Text('شهادة إتمام ${Content.levelName} ${Content.level}', textAlign: TextAlign.center, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w900, color: Colors.white)),
           const SizedBox(height: 6),
           Text('بنتيجة $pct%', style: const TextStyle(color: Colors.white, fontSize: 16)),
           const SizedBox(height: 8),

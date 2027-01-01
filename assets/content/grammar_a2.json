@@ -1,0 +1,947 @@
+{
+ "level": "A2",
+ "title": "الجرامر – المستوى التاني",
+ "lessons": [
+  {
+   "id": "g2_was_were",
+   "title": "الماضي من فعل الكينونة: was / were",
+   "intro": "لما نتكلم عن حاجة كانت في الماضي، am و is بيبقوا was، و are بيبقى were.",
+   "points": [
+    "I / he / she / it ← was: I was tired yesterday.",
+    "you / we / they ← were: They were at home.",
+    "النفي: wasn't و weren't: She wasn't at school.",
+    "السؤال: نقدّم was أو were: Were you happy?"
+   ],
+   "examples": [
+    [
+     "I was at the beach yesterday.",
+     "أنا كنت على الشط امبارح."
+    ],
+    [
+     "They were very hungry.",
+     "هما كانوا جعانين جدًا."
+    ],
+    [
+     "Was it cold last night?",
+     "كانت الدنيا برد امبارح بالليل؟"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "She ___ sick yesterday.",
+     "options": [
+      "was",
+      "were",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "We ___ at the park last Friday.",
+     "options": [
+      "was",
+      "were",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "أنهي جملة صح؟",
+     "options": [
+      "They was busy.",
+      "They were busy.",
+      "They is busy."
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ you at home last night?",
+     "options": [
+      "Was",
+      "Were",
+      "Did"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "أنا ماكنتش تعبان.",
+     "answer": "I wasn't tired"
+    }
+   ]
+  },
+  {
+   "id": "g2_past_regular",
+   "title": "الماضي البسيط: الأفعال المنتظمة (ed-)",
+   "intro": "الماضي البسيط بنستخدمه لحاجة حصلت وخلصت. أغلب الأفعال بنزود عليها ed في آخرها.",
+   "points": [
+    "play ← played، watch ← watched، visit ← visited.",
+    "لو الفعل آخره e نزود d بس: dance ← danced، arrive ← arrived.",
+    "لو آخره حرف ساكن + y نخليها ied: study ← studied، carry ← carried.",
+    "الفعل في الماضي نفس الشكل مع كل الضماير: I played / she played.",
+    "كلمات بتيجي مع الماضي: yesterday، last week، ago."
+   ],
+   "examples": [
+    [
+     "I watched TV yesterday.",
+     "أنا اتفرجت على التلفزيون امبارح."
+    ],
+    [
+     "She studied for the exam.",
+     "هي ذاكرت للامتحان."
+    ],
+    [
+     "We visited our grandmother last week.",
+     "إحنا زورنا جدتنا الأسبوع اللي فات."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "الماضي من play هو:",
+     "options": [
+      "plaied",
+      "played",
+      "playd"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "الماضي من study هو:",
+     "options": [
+      "studyed",
+      "studied",
+      "studed"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "He ___ football yesterday.",
+     "options": [
+      "play",
+      "plays",
+      "played"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "الماضي من dance هو:",
+     "options": [
+      "danced",
+      "danceed",
+      "dancd"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "order",
+     "ar": "هما وصلوا متأخر.",
+     "answer": "They arrived late"
+    }
+   ]
+  },
+  {
+   "id": "g2_past_irregular",
+   "title": "الماضي البسيط: الأفعال الشاذة",
+   "intro": "في أفعال مشهورة ماتاخدش ed، ليها شكل مختلف في الماضي ولازم نحفظها.",
+   "points": [
+    "go ← went، come ← came، eat ← ate، drink ← drank.",
+    "see ← saw، buy ← bought، take ← took، give ← gave.",
+    "have ← had، make ← made، write ← wrote، read ← read (بتتنطق red).",
+    "نصيحة: احفظ كل يوم 5 أفعال، وقولهم في جمل عن يومك."
+   ],
+   "examples": [
+    [
+     "I went to the market yesterday.",
+     "أنا رحت السوق امبارح."
+    ],
+    [
+     "She ate a sandwich.",
+     "هي أكلت ساندوتش."
+    ],
+    [
+     "We saw a lion at the zoo.",
+     "إحنا شفنا أسد في جنينة الحيوانات."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "الماضي من go هو:",
+     "options": [
+      "goed",
+      "went",
+      "gone"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "الماضي من eat هو:",
+     "options": [
+      "ate",
+      "eated",
+      "eaten"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "Yesterday I ___ a new phone.",
+     "options": [
+      "buy",
+      "buyed",
+      "bought"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "الماضي من see هو:",
+     "options": [
+      "seed",
+      "saw",
+      "seen"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "هو كتب رسالة.",
+     "answer": "He wrote a letter"
+    }
+   ]
+  },
+  {
+   "id": "g2_past_neg_q",
+   "title": "النفي والسؤال في الماضي: did / didn't",
+   "intro": "في الماضي بنستخدم did للسؤال و didn't للنفي، والفعل بعدهم بيرجع لأصله (من غير ed).",
+   "points": [
+    "النفي: I didn't go (مش I didn't went).",
+    "السؤال: Did you eat? ← Yes, I did. / No, I didn't.",
+    "مع كلمات السؤال: Where did you go? What did she buy?",
+    "did و didn't نفس الشكل مع كل الضماير."
+   ],
+   "examples": [
+    [
+     "I didn't see him yesterday.",
+     "أنا ماشفتوش امبارح."
+    ],
+    [
+     "Did you finish your homework?",
+     "خلصت واجبك؟"
+    ],
+    [
+     "Where did they go?",
+     "هما راحوا فين؟"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "She didn't ___ to school.",
+     "options": [
+      "went",
+      "go",
+      "goes"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ you like the film?",
+     "options": [
+      "Do",
+      "Did",
+      "Was"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "أنهي جملة صح؟",
+     "options": [
+      "He didn't ate.",
+      "He didn't eat.",
+      "He not ate."
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "What ___ you buy?",
+     "options": [
+      "did",
+      "do",
+      "were"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "order",
+     "ar": "إحنا ماسافرناش السنة اللي فاتت.",
+     "answer": "We didn't travel last year"
+    }
+   ]
+  },
+  {
+   "id": "g2_continuous",
+   "title": "المضارع المستمر: بيعمل دلوقتي (am/is/are + ing)",
+   "intro": "بنستخدمه لحاجة بتحصل دلوقتي حالًا: am أو is أو are وبعدها الفعل + ing.",
+   "points": [
+    "I am reading. / She is sleeping. / They are playing.",
+    "لو الفعل آخره e نشيلها: write ← writing، dance ← dancing.",
+    "أفعال قصيرة بنكرر آخر حرف: swim ← swimming، run ← running، sit ← sitting.",
+    "النفي: I'm not eating. السؤال: Are you listening?",
+    "كلمات بتيجي معاه: now، right now، at the moment."
+   ],
+   "examples": [
+    [
+     "I am studying now.",
+     "أنا بذاكر دلوقتي."
+    ],
+    [
+     "The baby is sleeping.",
+     "البيبي نايم."
+    ],
+    [
+     "Are they watching TV?",
+     "هما بيتفرجوا على التلفزيون؟"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "Look! The cat ___ on the roof.",
+     "options": [
+      "sleep",
+      "is sleeping",
+      "sleeping"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "الصح من swim + ing:",
+     "options": [
+      "swiming",
+      "swimming",
+      "swimeing"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "They ___ football now.",
+     "options": [
+      "is playing",
+      "are playing",
+      "plays"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "الصح من write + ing:",
+     "options": [
+      "writeing",
+      "writting",
+      "writing"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "order",
+     "ar": "هي بتطبخ العشا.",
+     "answer": "She is cooking dinner"
+    }
+   ]
+  },
+  {
+   "id": "g2_going_to",
+   "title": "المستقبل: going to (خطة ناوي عليها)",
+   "intro": "لما تكون ناوي ومخطط تعمل حاجة، بنقول am/is/are + going to + الفعل.",
+   "points": [
+    "I'm going to travel next week.",
+    "She is going to visit her aunt.",
+    "النفي: I'm not going to buy it. السؤال: Are you going to come?",
+    "كلمات بتيجي معاه: tomorrow، next week، next year، tonight."
+   ],
+   "examples": [
+    [
+     "I'm going to study tonight.",
+     "أنا هذاكر الليلة."
+    ],
+    [
+     "We are going to visit the museum.",
+     "إحنا هنزور المتحف."
+    ],
+    [
+     "Is he going to play tomorrow?",
+     "هو هيلعب بكرة؟"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I ___ going to call you tomorrow.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "They are going ___ a new car.",
+     "options": [
+      "buy",
+      "to buy",
+      "buying"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ she going to come?",
+     "options": [
+      "Is",
+      "Are",
+      "Does"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "أنهي جملة صح؟",
+     "options": [
+      "We going to travel.",
+      "We are going to travel.",
+      "We are go to travel."
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "أنا هزور جدي بكرة.",
+     "answer": "I'm going to visit my grandfather tomorrow"
+    }
+   ]
+  },
+  {
+   "id": "g2_will",
+   "title": "المستقبل: will (قرار دلوقتي أو توقع)",
+   "intro": "will + الفعل بنستخدمها لقرار بناخده حالًا، أو توقع، أو وعد. ونفس الشكل مع كل الضماير.",
+   "points": [
+    "قرار حالًا: The phone is ringing. I'll answer it.",
+    "توقع: It will rain tomorrow.",
+    "وعد: I will help you.",
+    "النفي: won't (will not): I won't forget.",
+    "السؤال: Will you come?"
+   ],
+   "examples": [
+    [
+     "I'll carry your bag.",
+     "أنا هشيلك الشنطة."
+    ],
+    [
+     "It will be hot tomorrow.",
+     "بكرة الجو هيبقى حر."
+    ],
+    [
+     "Don't worry, I won't be late.",
+     "ماتقلقش، مش هتأخر."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I think it ___ rain tomorrow.",
+     "options": [
+      "will",
+      "is",
+      "does"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "She will ___ you.",
+     "options": [
+      "helps",
+      "help",
+      "helping"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "النفي من will هو:",
+     "options": [
+      "willn't",
+      "won't",
+      "don't will"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "___ you come to my party?",
+     "options": [
+      "Will",
+      "Do",
+      "Are"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "order",
+     "ar": "أنا هساعدك.",
+     "answer": "I will help you"
+    }
+   ]
+  },
+  {
+   "id": "g2_comparative",
+   "title": "المقارنة بين حاجتين (bigger / more beautiful)",
+   "intro": "لما نقارن بين حاجتين بنستخدم الصفة + er + than، أو more + الصفة + than لو الصفة طويلة.",
+   "points": [
+    "صفات قصيرة: tall ← taller، cheap ← cheaper، big ← bigger.",
+    "صفة آخرها y: easy ← easier، heavy ← heavier.",
+    "صفات طويلة: more expensive، more beautiful، more dangerous.",
+    "شواذ: good ← better، bad ← worse.",
+    "بعدها than: My brother is taller than me."
+   ],
+   "examples": [
+    [
+     "An elephant is bigger than a lion.",
+     "الفيل أكبر من الأسد."
+    ],
+    [
+     "This phone is more expensive than that one.",
+     "التليفون ده أغلى من ده."
+    ],
+    [
+     "Today is better than yesterday.",
+     "النهارده أحسن من امبارح."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "A car is ___ than a bike.",
+     "options": [
+      "fast",
+      "faster",
+      "more fast"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "Gold is ___ than silver.",
+     "options": [
+      "expensiver",
+      "more expensive",
+      "most expensive"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "المقارنة من good هي:",
+     "options": [
+      "gooder",
+      "better",
+      "more good"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "المقارنة من easy هي:",
+     "options": [
+      "easyer",
+      "easier",
+      "more easy"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "أخويا أطول مني.",
+     "answer": "My brother is taller than me"
+    }
+   ]
+  },
+  {
+   "id": "g2_superlative",
+   "title": "أفعل التفضيل: the biggest / the most",
+   "intro": "لما نقول إن حاجة هي الأكتر في مجموعة كلها، بنستخدم the + الصفة + est، أو the most + الصفة الطويلة.",
+   "points": [
+    "tall ← the tallest، big ← the biggest، cheap ← the cheapest.",
+    "easy ← the easiest، happy ← the happiest.",
+    "صفات طويلة: the most beautiful، the most expensive.",
+    "شواذ: good ← the best، bad ← the worst."
+   ],
+   "examples": [
+    [
+     "The Nile is the longest river in Africa.",
+     "النيل أطول نهر في أفريقيا."
+    ],
+    [
+     "She is the best student in the class.",
+     "هي أحسن طالبة في الفصل."
+    ],
+    [
+     "This is the most beautiful city.",
+     "دي أجمل مدينة."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "The elephant is ___ animal here.",
+     "options": [
+      "the bigger",
+      "the biggest",
+      "biggest"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "This is ___ day of my life!",
+     "options": [
+      "the best",
+      "the better",
+      "the goodest"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "It's ___ expensive car in the shop.",
+     "options": [
+      "the more",
+      "the most",
+      "most"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "أفعل التفضيل من happy:",
+     "options": [
+      "the happyest",
+      "the happiest",
+      "the most happy"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "ده أحسن مطعم.",
+     "answer": "This is the best restaurant"
+    }
+   ]
+  },
+  {
+   "id": "g2_can_must",
+   "title": "can / can't و must / mustn't",
+   "intro": "can يعني يقدر، و must يعني لازم. وبعدهم الفعل في أصله من غير to ومن غير s.",
+   "points": [
+    "I can swim. / She can't drive.",
+    "السؤال: Can you help me? (كمان بنستخدمها للطلب بأدب).",
+    "You must wear a seat belt. (لازم).",
+    "You mustn't run here. (ممنوع).",
+    "غلط: She cans / I can to swim."
+   ],
+   "examples": [
+    [
+     "I can speak English a little.",
+     "أنا بعرف أتكلم إنجليزي شوية."
+    ],
+    [
+     "Can I open the window?",
+     "ممكن أفتح الشباك؟"
+    ],
+    [
+     "You mustn't use your phone in the exam.",
+     "ممنوع تستخدم تليفونك في الامتحان."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "She ___ play the piano.",
+     "options": [
+      "can",
+      "cans",
+      "can to"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "You ___ stop at a red light.",
+     "options": [
+      "can't",
+      "must",
+      "mustn't"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "You ___ smoke in the hospital.",
+     "options": [
+      "must",
+      "mustn't",
+      "can"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "أنهي جملة صح؟",
+     "options": [
+      "He can swims.",
+      "He can swim.",
+      "He can to swim."
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "ممكن تساعدني؟",
+     "answer": "Can you help me"
+    }
+   ]
+  },
+  {
+   "id": "g2_some_any",
+   "title": "some / any و much / many",
+   "intro": "some و any معناهم «شوية / أي». much و many معناهم «كتير»: many مع الحاجات اللي بتتعد، و much مع اللي ماتتعدش.",
+   "points": [
+    "some في الجمل المثبتة: I have some apples.",
+    "any في النفي والسؤال: I don't have any money. / Do you have any milk?",
+    "many مع اللي بيتعد: many books، many friends.",
+    "much مع اللي مابيتعدش: much water، much time.",
+    "السؤال عن الكمية: How many apples? / How much sugar?"
+   ],
+   "examples": [
+    [
+     "There is some milk in the fridge.",
+     "فيه شوية لبن في التلاجة."
+    ],
+    [
+     "We don't have any bread.",
+     "إحنا مفيش عندنا عيش خالص."
+    ],
+    [
+     "How many brothers do you have?",
+     "عندك كام أخ؟"
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I have ___ friends in Cairo.",
+     "options": [
+      "some",
+      "any",
+      "much"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "Is there ___ sugar?",
+     "options": [
+      "some",
+      "any",
+      "many"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "How ___ water do you drink?",
+     "options": [
+      "many",
+      "much",
+      "some"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "How ___ books are on the table?",
+     "options": [
+      "much",
+      "many",
+      "any"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "مفيش عندي أي فلوس.",
+     "answer": "I don't have any money"
+    }
+   ]
+  },
+  {
+   "id": "g2_in_on_at",
+   "title": "حروف الوقت: in / on / at",
+   "intro": "in و on و at بنستخدمهم مع الوقت، وكل واحد ليه مكانه.",
+   "points": [
+    "at مع الساعة: at 7 o'clock، at night، at the weekend.",
+    "on مع الأيام والتواريخ: on Friday، on my birthday، on 5 May.",
+    "in مع الشهور والسنين والفصول: in May، in 2027، in summer، in the morning."
+   ],
+   "examples": [
+    [
+     "I wake up at six o'clock.",
+     "أنا بصحى الساعة ستة."
+    ],
+    [
+     "We go to the beach in summer.",
+     "إحنا بنروح الشط في الصيف."
+    ],
+    [
+     "The party is on Friday.",
+     "الحفلة يوم الجمعة."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "I have lunch ___ two o'clock.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "mcq",
+     "q": "My birthday is ___ March.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "See you ___ Monday!",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "It's cold ___ winter.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "order",
+     "ar": "أنا بذاكر بالليل.",
+     "answer": "I study at night"
+    }
+   ]
+  },
+  {
+   "id": "g2_possessive",
+   "title": "الملكية: my, your… و 's",
+   "intro": "عشان نقول الحاجة دي بتاعة مين، بنستخدم صفات الملكية قبل الاسم، أو 's بعد اسم الشخص.",
+   "points": [
+    "I ← my، you ← your، he ← his، she ← her، it ← its، we ← our، they ← their.",
+    "This is my bag. / Her name is Sara.",
+    "مع اسم الشخص: Ali's car = عربية علي. My mother's phone = تليفون أمي.",
+    "السؤال: Whose book is this? = الكتاب ده بتاع مين؟"
+   ],
+   "examples": [
+    [
+     "This is my brother's room.",
+     "دي أوضة أخويا."
+    ],
+    [
+     "Their house is big.",
+     "بيتهم كبير."
+    ],
+    [
+     "Whose pen is this? It's Omar's.",
+     "القلم ده بتاع مين؟ بتاع عمر."
+    ]
+   ],
+   "exercises": [
+    {
+     "kind": "mcq",
+     "q": "She loves ___ cat.",
+     "options": [
+      "his",
+      "her",
+      "their"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "عربية أبويا بالإنجليزي:",
+     "options": [
+      "my father car",
+      "my father's car",
+      "my car father"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "mcq",
+     "q": "We visit ___ grandmother every Friday.",
+     "options": [
+      "our",
+      "we",
+      "us"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "mcq",
+     "q": "___ bag is this?",
+     "options": [
+      "Who",
+      "Whose",
+      "Where"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "order",
+     "ar": "دي أوضة أختي.",
+     "answer": "This is my sister's room"
+    }
+   ]
+  }
+ ]
+}

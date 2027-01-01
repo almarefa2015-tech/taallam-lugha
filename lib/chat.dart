@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'monet.dart';
+import 'data.dart';
 import 'ui.dart';
 
 /// Server that talks to the AI model (Cloudflare Worker in /worker). Empty = not live yet.
@@ -186,7 +187,7 @@ class _ChatScreenState extends State<ChatScreen> {
         ..contentType = ContentType.json
         ..set('x-app', 'com.khaled.taallam_lugha')
         ..set('x-device', device);
-      req.add(utf8.encode(jsonEncode({'scenario': widget.scenario.id, 'level': 'A1', 'messages': history})));
+      req.add(utf8.encode(jsonEncode({'scenario': widget.scenario.id, 'level': Content.level, 'messages': history})));
       final res = await req.close().timeout(const Duration(seconds: 30));
       final body = await res.transform(utf8.decoder).join();
       client.close();

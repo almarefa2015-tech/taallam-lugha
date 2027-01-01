@@ -30,8 +30,11 @@ flutter:
   assets:
     - assets/content/a1_words.json
     - assets/content/grammar_a1.json
+    - assets/content/a2_words.json
+    - assets/content/grammar_a2.json
     - assets/content/placement.json
     - assets/cards/a1/
+    - assets/cards/a2/
     - assets/videos/a1/
     - assets/images/
     - assets/intro/
